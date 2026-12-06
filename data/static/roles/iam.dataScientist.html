@@ -75,7 +75,7 @@
         <p>Designed for a data scientist power user to manage data platform services and associated Compute services for analyzing data and building data processing, transformation and analysis pipelines.</p>
     </div>
 
-    <h2>Included Permissions <span class="count">(1195)</span></h2>
+    <h2>Included Permissions <span class="count">(1197)</span></h2>
 <ul class="list">
     <li><a href="/permissions/aiplatform.agentAnomalyDetectionScopes.create">aiplatform.agentAnomalyDetectionScopes.create</a></li>
     <li><a href="/permissions/aiplatform.agentAnomalyDetectionScopes.delete">aiplatform.agentAnomalyDetectionScopes.delete</a></li>
@@ -90,7 +90,6 @@
     <li><a href="/permissions/aiplatform.agents.delete">aiplatform.agents.delete</a></li>
     <li><a href="/permissions/aiplatform.agents.get">aiplatform.agents.get</a></li>
     <li><a href="/permissions/aiplatform.agents.list">aiplatform.agents.list</a></li>
-    <li><a href="/permissions/aiplatform.agents.search">aiplatform.agents.search</a></li>
     <li><a href="/permissions/aiplatform.agents.update">aiplatform.agents.update</a></li>
     <li><a href="/permissions/aiplatform.analyzedInvocations.get">aiplatform.analyzedInvocations.get</a></li>
     <li><a href="/permissions/aiplatform.analyzedInvocations.list">aiplatform.analyzedInvocations.list</a></li>
@@ -191,12 +190,10 @@
     <li><a href="/permissions/aiplatform.endpoints.delete">aiplatform.endpoints.delete</a></li>
     <li><a href="/permissions/aiplatform.endpoints.deploy">aiplatform.endpoints.deploy</a></li>
     <li><a href="/permissions/aiplatform.endpoints.explain">aiplatform.endpoints.explain</a></li>
-    <li><a href="/permissions/aiplatform.endpoints.fetchPublisherModelConfig">aiplatform.endpoints.fetchPublisherModelConfig</a></li>
     <li><a href="/permissions/aiplatform.endpoints.get">aiplatform.endpoints.get</a></li>
     <li><a href="/permissions/aiplatform.endpoints.getIamPolicy">aiplatform.endpoints.getIamPolicy</a></li>
     <li><a href="/permissions/aiplatform.endpoints.list">aiplatform.endpoints.list</a></li>
     <li><a href="/permissions/aiplatform.endpoints.predict">aiplatform.endpoints.predict</a></li>
-    <li><a href="/permissions/aiplatform.endpoints.setPublisherModelConfig">aiplatform.endpoints.setPublisherModelConfig</a></li>
     <li><a href="/permissions/aiplatform.endpoints.undeploy">aiplatform.endpoints.undeploy</a></li>
     <li><a href="/permissions/aiplatform.endpoints.update">aiplatform.endpoints.update</a></li>
     <li><a href="/permissions/aiplatform.entityTypes.create">aiplatform.entityTypes.create</a></li>
@@ -343,11 +340,16 @@
     <li><a href="/permissions/aiplatform.locations.evaluateInstances">aiplatform.locations.evaluateInstances</a></li>
     <li><a href="/permissions/aiplatform.locations.get">aiplatform.locations.get</a></li>
     <li><a href="/permissions/aiplatform.locations.list">aiplatform.locations.list</a></li>
-    <li><a href="/permissions/aiplatform.memoryBanks.create">aiplatform.memoryBanks.create</a></li>
-    <li><a href="/permissions/aiplatform.memoryBanks.delete">aiplatform.memoryBanks.delete</a></li>
-    <li><a href="/permissions/aiplatform.memoryBanks.get">aiplatform.memoryBanks.get</a></li>
-    <li><a href="/permissions/aiplatform.memoryBanks.list">aiplatform.memoryBanks.list</a></li>
-    <li><a href="/permissions/aiplatform.memoryBanks.update">aiplatform.memoryBanks.update</a></li>
+    <li><a href="/permissions/aiplatform.memories.create">aiplatform.memories.create</a></li>
+    <li><a href="/permissions/aiplatform.memories.delete">aiplatform.memories.delete</a></li>
+    <li><a href="/permissions/aiplatform.memories.generate">aiplatform.memories.generate</a></li>
+    <li><a href="/permissions/aiplatform.memories.get">aiplatform.memories.get</a></li>
+    <li><a href="/permissions/aiplatform.memories.list">aiplatform.memories.list</a></li>
+    <li><a href="/permissions/aiplatform.memories.retrieve">aiplatform.memories.retrieve</a></li>
+    <li><a href="/permissions/aiplatform.memories.update">aiplatform.memories.update</a></li>
+    <li><a href="/permissions/aiplatform.memoryRevisions.get">aiplatform.memoryRevisions.get</a></li>
+    <li><a href="/permissions/aiplatform.memoryRevisions.list">aiplatform.memoryRevisions.list</a></li>
+    <li><a href="/permissions/aiplatform.memoryRevisions.rollback">aiplatform.memoryRevisions.rollback</a></li>
     <li><a href="/permissions/aiplatform.metadataSchemas.create">aiplatform.metadataSchemas.create</a></li>
     <li><a href="/permissions/aiplatform.metadataSchemas.delete">aiplatform.metadataSchemas.delete</a></li>
     <li><a href="/permissions/aiplatform.metadataSchemas.get">aiplatform.metadataSchemas.get</a></li>
@@ -457,8 +459,6 @@
     <li><a href="/permissions/aiplatform.reasoningEngines.list">aiplatform.reasoningEngines.list</a></li>
     <li><a href="/permissions/aiplatform.reasoningEngines.query">aiplatform.reasoningEngines.query</a></li>
     <li><a href="/permissions/aiplatform.reasoningEngines.update">aiplatform.reasoningEngines.update</a></li>
-    <li><a href="/permissions/aiplatform.responses.delete">aiplatform.responses.delete</a></li>
-    <li><a href="/permissions/aiplatform.responses.get">aiplatform.responses.get</a></li>
     <li><a href="/permissions/aiplatform.sandboxEnvironments.create">aiplatform.sandboxEnvironments.create</a></li>
     <li><a href="/permissions/aiplatform.sandboxEnvironments.delete">aiplatform.sandboxEnvironments.delete</a></li>
     <li><a href="/permissions/aiplatform.sandboxEnvironments.execute">aiplatform.sandboxEnvironments.execute</a></li>
@@ -476,7 +476,14 @@
     <li><a href="/permissions/aiplatform.semanticGovernancePolicies.update">aiplatform.semanticGovernancePolicies.update</a></li>
     <li><a href="/permissions/aiplatform.semanticGovernancePolicyEngine.get">aiplatform.semanticGovernancePolicyEngine.get</a></li>
     <li><a href="/permissions/aiplatform.semanticGovernancePolicyEngine.update">aiplatform.semanticGovernancePolicyEngine.update</a></li>
+    <li><a href="/permissions/aiplatform.sessionEvents.append">aiplatform.sessionEvents.append</a></li>
+    <li><a href="/permissions/aiplatform.sessionEvents.list">aiplatform.sessionEvents.list</a></li>
+    <li><a href="/permissions/aiplatform.sessions.create">aiplatform.sessions.create</a></li>
+    <li><a href="/permissions/aiplatform.sessions.delete">aiplatform.sessions.delete</a></li>
+    <li><a href="/permissions/aiplatform.sessions.get">aiplatform.sessions.get</a></li>
+    <li><a href="/permissions/aiplatform.sessions.list">aiplatform.sessions.list</a></li>
     <li><a href="/permissions/aiplatform.sessions.run">aiplatform.sessions.run</a></li>
+    <li><a href="/permissions/aiplatform.sessions.update">aiplatform.sessions.update</a></li>
     <li><a href="/permissions/aiplatform.specialistPools.create">aiplatform.specialistPools.create</a></li>
     <li><a href="/permissions/aiplatform.specialistPools.delete">aiplatform.specialistPools.delete</a></li>
     <li><a href="/permissions/aiplatform.specialistPools.get">aiplatform.specialistPools.get</a></li>
@@ -537,17 +544,12 @@
     <li><a href="/permissions/aiplatform.tuningJobs.optimizePrompt">aiplatform.tuningJobs.optimizePrompt</a></li>
     <li><a href="/permissions/aiplatform.tuningJobs.validateReinforcementTuningReward">aiplatform.tuningJobs.validateReinforcementTuningReward</a></li>
     <li><a href="/permissions/aiplatform.tuningJobs.vertexTune">aiplatform.tuningJobs.vertexTune</a></li>
-    <li><a href="/permissions/aiplatform.voices.create">aiplatform.voices.create</a></li>
-    <li><a href="/permissions/aiplatform.voices.delete">aiplatform.voices.delete</a></li>
-    <li><a href="/permissions/aiplatform.voices.get">aiplatform.voices.get</a></li>
-    <li><a href="/permissions/aiplatform.voices.list">aiplatform.voices.list</a></li>
     <li><a href="/permissions/alloydb.backups.get">alloydb.backups.get</a></li>
     <li><a href="/permissions/alloydb.backups.list">alloydb.backups.list</a></li>
     <li><a href="/permissions/alloydb.backups.listEffectiveTags">alloydb.backups.listEffectiveTags</a></li>
     <li><a href="/permissions/alloydb.backups.listTagBindings">alloydb.backups.listTagBindings</a></li>
     <li><a href="/permissions/alloydb.clusters.export">alloydb.clusters.export</a></li>
     <li><a href="/permissions/alloydb.clusters.get">alloydb.clusters.get</a></li>
-    <li><a href="/permissions/alloydb.clusters.getBackupDr">alloydb.clusters.getBackupDr</a></li>
     <li><a href="/permissions/alloydb.clusters.list">alloydb.clusters.list</a></li>
     <li><a href="/permissions/alloydb.clusters.listEffectiveTags">alloydb.clusters.listEffectiveTags</a></li>
     <li><a href="/permissions/alloydb.clusters.listTagBindings">alloydb.clusters.listTagBindings</a></li>
