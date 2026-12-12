@@ -75,7 +75,7 @@
         <p>Read-only access to view, list, and inspect most GCP resources.</p>
     </div>
 
-    <h2>Included Permissions <span class="count">(6427)</span></h2>
+    <h2>Included Permissions <span class="count">(6423)</span></h2>
 <ul class="list">
     <li><a href="/permissions/accessapproval.requests.get">accessapproval.requests.get</a></li>
     <li><a href="/permissions/accessapproval.requests.list">accessapproval.requests.list</a></li>
@@ -142,9 +142,6 @@
     <li><a href="/permissions/aiplatform.agentAnomalyDetectionScopes.list">aiplatform.agentAnomalyDetectionScopes.list</a></li>
     <li><a href="/permissions/aiplatform.agentExamples.get">aiplatform.agentExamples.get</a></li>
     <li><a href="/permissions/aiplatform.agentExamples.list">aiplatform.agentExamples.list</a></li>
-    <li><a href="/permissions/aiplatform.agents.get">aiplatform.agents.get</a></li>
-    <li><a href="/permissions/aiplatform.agents.getIamPolicy">aiplatform.agents.getIamPolicy</a></li>
-    <li><a href="/permissions/aiplatform.agents.list">aiplatform.agents.list</a></li>
     <li><a href="/permissions/aiplatform.agents.search">aiplatform.agents.search</a></li>
     <li><a href="/permissions/aiplatform.analyzedInvocations.get">aiplatform.analyzedInvocations.get</a></li>
     <li><a href="/permissions/aiplatform.analyzedInvocations.list">aiplatform.analyzedInvocations.list</a></li>
@@ -159,11 +156,16 @@
     <li><a href="/permissions/aiplatform.apps.list">aiplatform.apps.list</a></li>
     <li><a href="/permissions/aiplatform.artifacts.get">aiplatform.artifacts.get</a></li>
     <li><a href="/permissions/aiplatform.artifacts.list">aiplatform.artifacts.list</a></li>
+    <li><a href="/permissions/aiplatform.backtests.get">aiplatform.backtests.get</a></li>
+    <li><a href="/permissions/aiplatform.backtests.list">aiplatform.backtests.list</a></li>
     <li><a href="/permissions/aiplatform.batchPredictionJobs.get">aiplatform.batchPredictionJobs.get</a></li>
     <li><a href="/permissions/aiplatform.batchPredictionJobs.list">aiplatform.batchPredictionJobs.list</a></li>
     <li><a href="/permissions/aiplatform.cacheConfigs.get">aiplatform.cacheConfigs.get</a></li>
     <li><a href="/permissions/aiplatform.cachedContents.get">aiplatform.cachedContents.get</a></li>
     <li><a href="/permissions/aiplatform.cachedContents.list">aiplatform.cachedContents.list</a></li>
+    <li><a href="/permissions/aiplatform.claudeFiles.download">aiplatform.claudeFiles.download</a></li>
+    <li><a href="/permissions/aiplatform.claudeFiles.get">aiplatform.claudeFiles.get</a></li>
+    <li><a href="/permissions/aiplatform.claudeFiles.list">aiplatform.claudeFiles.list</a></li>
     <li><a href="/permissions/aiplatform.consents.get">aiplatform.consents.get</a></li>
     <li><a href="/permissions/aiplatform.contexts.get">aiplatform.contexts.get</a></li>
     <li><a href="/permissions/aiplatform.contexts.list">aiplatform.contexts.list</a></li>
@@ -339,8 +341,6 @@
     <li><a href="/permissions/aiplatform.specialistPools.list">aiplatform.specialistPools.list</a></li>
     <li><a href="/permissions/aiplatform.studies.get">aiplatform.studies.get</a></li>
     <li><a href="/permissions/aiplatform.studies.list">aiplatform.studies.list</a></li>
-    <li><a href="/permissions/aiplatform.tasks.get">aiplatform.tasks.get</a></li>
-    <li><a href="/permissions/aiplatform.tasks.list">aiplatform.tasks.list</a></li>
     <li><a href="/permissions/aiplatform.tensorboardExperiments.get">aiplatform.tensorboardExperiments.get</a></li>
     <li><a href="/permissions/aiplatform.tensorboardExperiments.list">aiplatform.tensorboardExperiments.list</a></li>
     <li><a href="/permissions/aiplatform.tensorboardRuns.get">aiplatform.tensorboardRuns.get</a></li>
@@ -647,8 +647,6 @@
     <li><a href="/permissions/appengine.instances.get">appengine.instances.get</a></li>
     <li><a href="/permissions/appengine.instances.list">appengine.instances.list</a></li>
     <li><a href="/permissions/appengine.memcache.get">appengine.memcache.get</a></li>
-    <li><a href="/permissions/appengine.memcache.getKey">appengine.memcache.getKey</a></li>
-    <li><a href="/permissions/appengine.memcache.list">appengine.memcache.list</a></li>
     <li><a href="/permissions/appengine.operations.get">appengine.operations.get</a></li>
     <li><a href="/permissions/appengine.operations.list">appengine.operations.list</a></li>
     <li><a href="/permissions/appengine.runtimes.actAsAdmin">appengine.runtimes.actAsAdmin</a></li>
@@ -4111,6 +4109,8 @@
     <li><a href="/permissions/geminidataanalytics.locations.chat">geminidataanalytics.locations.chat</a></li>
     <li><a href="/permissions/geminidataanalytics.locations.get">geminidataanalytics.locations.get</a></li>
     <li><a href="/permissions/geminidataanalytics.locations.list">geminidataanalytics.locations.list</a></li>
+    <li><a href="/permissions/geminidataanalytics.locations.queryData">geminidataanalytics.locations.queryData</a></li>
+    <li><a href="/permissions/geminidataanalytics.locations.suggestContext">geminidataanalytics.locations.suggestContext</a></li>
     <li><a href="/permissions/geminidataanalytics.locations.useDataEngineeringAgent">geminidataanalytics.locations.useDataEngineeringAgent</a></li>
     <li><a href="/permissions/geminidataanalytics.operations.get">geminidataanalytics.operations.get</a></li>
     <li><a href="/permissions/geminidataanalytics.operations.list">geminidataanalytics.operations.list</a></li>
@@ -4420,9 +4420,6 @@
     <li><a href="/permissions/integrations.suspensions.list">integrations.suspensions.list</a></li>
     <li><a href="/permissions/integrations.templates.get">integrations.templates.get</a></li>
     <li><a href="/permissions/integrations.templates.list">integrations.templates.list</a></li>
-    <li><a href="/permissions/integrations.templates.share">integrations.templates.share</a></li>
-    <li><a href="/permissions/integrations.templates.unshare">integrations.templates.unshare</a></li>
-    <li><a href="/permissions/integrations.templates.use">integrations.templates.use</a></li>
     <li><a href="/permissions/integrations.testCases.get">integrations.testCases.get</a></li>
     <li><a href="/permissions/integrations.testCases.list">integrations.testCases.list</a></li>
     <li><a href="/permissions/issuerswitch.accountManagerTransactions.list">issuerswitch.accountManagerTransactions.list</a></li>
@@ -5042,9 +5039,6 @@
     <li><a href="/permissions/notebooks.locations.list">notebooks.locations.list</a></li>
     <li><a href="/permissions/notebooks.operations.get">notebooks.operations.get</a></li>
     <li><a href="/permissions/notebooks.operations.list">notebooks.operations.list</a></li>
-    <li><a href="/permissions/notebooks.runtimes.get">notebooks.runtimes.get</a></li>
-    <li><a href="/permissions/notebooks.runtimes.getIamPolicy">notebooks.runtimes.getIamPolicy</a></li>
-    <li><a href="/permissions/notebooks.runtimes.list">notebooks.runtimes.list</a></li>
     <li><a href="/permissions/notebooks.schedules.get">notebooks.schedules.get</a></li>
     <li><a href="/permissions/notebooks.schedules.getIamPolicy">notebooks.schedules.getIamPolicy</a></li>
     <li><a href="/permissions/notebooks.schedules.list">notebooks.schedules.list</a></li>
@@ -5987,6 +5981,8 @@
     <li><a href="/permissions/servicehealth.artifacts.list">servicehealth.artifacts.list</a></li>
     <li><a href="/permissions/servicehealth.events.get">servicehealth.events.get</a></li>
     <li><a href="/permissions/servicehealth.events.list">servicehealth.events.list</a></li>
+    <li><a href="/permissions/servicehealth.impacts.get">servicehealth.impacts.get</a></li>
+    <li><a href="/permissions/servicehealth.impacts.list">servicehealth.impacts.list</a></li>
     <li><a href="/permissions/servicehealth.locations.get">servicehealth.locations.get</a></li>
     <li><a href="/permissions/servicehealth.locations.list">servicehealth.locations.list</a></li>
     <li><a href="/permissions/servicehealth.organizationEvents.get">servicehealth.organizationEvents.get</a></li>

@@ -85439,6 +85439,8 @@
         "agentregistry.bindings.get",
         "agentregistry.bindings.list",
         "agentregistry.bindings.update",
+        "agentregistry.endpoints.get",
+        "agentregistry.endpoints.list",
         "agentregistry.mcpServers.get",
         "agentregistry.mcpServers.list",
         "agentregistry.mcpServers.search",
@@ -85513,6 +85515,7 @@
         "discoveryengine.completionConfigs.completeQuery",
         "discoveryengine.conversations.converse",
         "discoveryengine.conversations.create",
+        "discoveryengine.dataConnectors.executeAction",
         "discoveryengine.dataConnectors.get",
         "discoveryengine.dataStores.completeQuery",
         "discoveryengine.servingConfigs.answer",
@@ -86319,8 +86322,6 @@
         "aiplatform.agentAnomalyDetectionScopes.list",
         "aiplatform.agentExamples.get",
         "aiplatform.agentExamples.list",
-        "aiplatform.agents.get",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
@@ -86335,11 +86336,16 @@
         "aiplatform.apps.list",
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.get",
         "aiplatform.batchPredictionJobs.list",
         "aiplatform.cacheConfigs.get",
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.contexts.get",
         "aiplatform.contexts.list",
@@ -86432,8 +86438,12 @@
         "aiplatform.locations.evaluateInstances",
         "aiplatform.locations.get",
         "aiplatform.locations.list",
+        "aiplatform.memories.get",
+        "aiplatform.memories.list",
         "aiplatform.memoryBanks.get",
         "aiplatform.memoryBanks.list",
+        "aiplatform.memoryRevisions.get",
+        "aiplatform.memoryRevisions.list",
         "aiplatform.metadataSchemas.get",
         "aiplatform.metadataSchemas.list",
         "aiplatform.metadataStores.get",
@@ -86498,13 +86508,14 @@
         "aiplatform.semanticGovernancePolicies.get",
         "aiplatform.semanticGovernancePolicies.list",
         "aiplatform.semanticGovernancePolicyEngine.get",
+        "aiplatform.sessionEvents.list",
+        "aiplatform.sessions.get",
+        "aiplatform.sessions.list",
         "aiplatform.specialistPools.get",
         "aiplatform.specialistPools.list",
         "aiplatform.specialistPools.update",
         "aiplatform.studies.get",
         "aiplatform.studies.list",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
         "aiplatform.tensorboardExperiments.get",
         "aiplatform.tensorboardExperiments.list",
         "aiplatform.tensorboardRuns.get",
@@ -86896,10 +86907,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -87170,10 +87177,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -88174,8 +88177,6 @@
         "aiplatform.agentAnomalyDetectionScopes.list",
         "aiplatform.agentExamples.get",
         "aiplatform.agentExamples.list",
-        "aiplatform.agents.get",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
@@ -88190,11 +88191,16 @@
         "aiplatform.apps.list",
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.get",
         "aiplatform.batchPredictionJobs.list",
         "aiplatform.cacheConfigs.get",
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.contexts.get",
         "aiplatform.contexts.list",
@@ -88287,8 +88293,12 @@
         "aiplatform.locations.evaluateInstances",
         "aiplatform.locations.get",
         "aiplatform.locations.list",
+        "aiplatform.memories.get",
+        "aiplatform.memories.list",
         "aiplatform.memoryBanks.get",
         "aiplatform.memoryBanks.list",
+        "aiplatform.memoryRevisions.get",
+        "aiplatform.memoryRevisions.list",
         "aiplatform.metadataSchemas.get",
         "aiplatform.metadataSchemas.list",
         "aiplatform.metadataStores.get",
@@ -88353,13 +88363,14 @@
         "aiplatform.semanticGovernancePolicies.get",
         "aiplatform.semanticGovernancePolicies.list",
         "aiplatform.semanticGovernancePolicyEngine.get",
+        "aiplatform.sessionEvents.list",
+        "aiplatform.sessions.get",
+        "aiplatform.sessions.list",
         "aiplatform.specialistPools.get",
         "aiplatform.specialistPools.list",
         "aiplatform.specialistPools.update",
         "aiplatform.studies.get",
         "aiplatform.studies.list",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
         "aiplatform.tensorboardExperiments.get",
         "aiplatform.tensorboardExperiments.list",
         "aiplatform.tensorboardRuns.get",
@@ -88751,10 +88762,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -89025,10 +89032,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -92368,12 +92371,7 @@
         "aiplatform.agentExamples.list",
         "aiplatform.agentExamples.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.getIamPolicy",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -92399,6 +92397,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -92411,6 +92412,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.consents.update",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
@@ -92800,12 +92806,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -93451,8 +93451,6 @@
         "appengine.memcache.addKey",
         "appengine.memcache.flush",
         "appengine.memcache.get",
-        "appengine.memcache.getKey",
-        "appengine.memcache.list",
         "appengine.memcache.update",
         "appengine.operations.get",
         "appengine.operations.list",
@@ -98885,6 +98883,7 @@
         "developerconnect.connections.processGitHubAppCreationCallback",
         "developerconnect.connections.processGitHubOAuthCallback",
         "developerconnect.connections.update",
+        "developerconnect.connections.use",
         "developerconnect.deploymentEvents.get",
         "developerconnect.deploymentEvents.list",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
@@ -98902,6 +98901,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.insightsConfigs.create",
         "developerconnect.insightsConfigs.delete",
         "developerconnect.insightsConfigs.get",
@@ -100388,6 +100388,8 @@
         "geminidataanalytics.locations.chat",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "geminidataanalytics.operations.cancel",
         "geminidataanalytics.operations.delete",
@@ -102254,18 +102256,6 @@
         "notebooks.operations.delete",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.create",
-        "notebooks.runtimes.delete",
-        "notebooks.runtimes.diagnose",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
-        "notebooks.runtimes.reset",
-        "notebooks.runtimes.start",
-        "notebooks.runtimes.stop",
-        "notebooks.runtimes.switch",
-        "notebooks.runtimes.update",
-        "notebooks.runtimes.upgrade",
         "notebooks.schedules.create",
         "notebooks.schedules.delete",
         "notebooks.schedules.get",
@@ -103949,6 +103939,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -105942,6 +105934,150 @@
         "faulttesting.validations.listTagBindings",
         "resourcemanager.projects.get",
         "resourcemanager.projects.list"
+      ],
+      "etag": "AA=="
+    },
+    {
+      "name": "roles/faulttesting.serviceAgent",
+      "title": "Fault Testing Service Agent",
+      "description": "Gives Fault Testing Service Account access to required resources.",
+      "stage": "GA",
+      "included_permissions": [
+        "cloudasset.assets.searchAllResources",
+        "cloudsql.instances.failover",
+        "cloudsql.instances.get",
+        "cloudsql.instances.list",
+        "cloudsql.instances.promoteReplica",
+        "cloudsql.instances.update",
+        "compute.autoscalers.get",
+        "compute.autoscalers.list",
+        "compute.autoscalers.update",
+        "compute.backendServices.get",
+        "compute.backendServices.list",
+        "compute.backendServices.update",
+        "compute.backendServices.use",
+        "compute.disks.create",
+        "compute.disks.setLabels",
+        "compute.disks.use",
+        "compute.firewallPolicies.get",
+        "compute.forwardingRules.create",
+        "compute.forwardingRules.delete",
+        "compute.forwardingRules.get",
+        "compute.forwardingRules.list",
+        "compute.forwardingRules.update",
+        "compute.globalForwardingRules.update",
+        "compute.healthChecks.get",
+        "compute.healthChecks.use",
+        "compute.httpHealthChecks.use",
+        "compute.httpsHealthChecks.use",
+        "compute.instanceGroupManagers.create",
+        "compute.instanceGroupManagers.delete",
+        "compute.instanceGroupManagers.get",
+        "compute.instanceGroupManagers.list",
+        "compute.instanceGroupManagers.update",
+        "compute.instanceGroupManagers.use",
+        "compute.instanceGroups.delete",
+        "compute.instanceGroups.get",
+        "compute.instanceGroups.list",
+        "compute.instanceGroups.use",
+        "compute.instanceTemplates.create",
+        "compute.instanceTemplates.delete",
+        "compute.instanceTemplates.get",
+        "compute.instanceTemplates.useReadOnly",
+        "compute.instances.create",
+        "compute.instances.createTagBinding",
+        "compute.instances.delete",
+        "compute.instances.deleteTagBinding",
+        "compute.instances.get",
+        "compute.instances.list",
+        "compute.instances.listEffectiveTags",
+        "compute.instances.listTagBindings",
+        "compute.instances.setLabels",
+        "compute.instances.setMetadata",
+        "compute.instances.setTags",
+        "compute.networks.create",
+        "compute.networks.delete",
+        "compute.networks.get",
+        "compute.networks.list",
+        "compute.networks.setFirewallPolicy",
+        "compute.networks.updatePolicy",
+        "compute.networks.use",
+        "compute.regionBackendServices.create",
+        "compute.regionBackendServices.delete",
+        "compute.regionBackendServices.get",
+        "compute.regionBackendServices.update",
+        "compute.regionBackendServices.use",
+        "compute.regionFirewallPolicies.create",
+        "compute.regionFirewallPolicies.delete",
+        "compute.regionFirewallPolicies.get",
+        "compute.regionFirewallPolicies.list",
+        "compute.regionFirewallPolicies.update",
+        "compute.regionFirewallPolicies.use",
+        "compute.regionHealthChecks.create",
+        "compute.regionHealthChecks.delete",
+        "compute.regionHealthChecks.get",
+        "compute.regionHealthChecks.list",
+        "compute.regionHealthChecks.update",
+        "compute.regionHealthChecks.use",
+        "compute.regionHealthChecks.useReadOnly",
+        "compute.regionOperations.get",
+        "compute.regionOperations.list",
+        "compute.regionTargetHttpProxies.get",
+        "compute.regionTargetHttpsProxies.get",
+        "compute.regionUrlMaps.get",
+        "compute.subnetworks.create",
+        "compute.subnetworks.delete",
+        "compute.subnetworks.get",
+        "compute.subnetworks.list",
+        "compute.subnetworks.use",
+        "compute.subnetworks.useExternalIp",
+        "compute.targetHttpProxies.get",
+        "compute.targetHttpProxies.list",
+        "compute.targetHttpsProxies.get",
+        "compute.targetHttpsProxies.list",
+        "compute.urlMaps.get",
+        "compute.urlMaps.list",
+        "compute.zoneOperations.get",
+        "compute.zoneOperations.list",
+        "container.clusters.get",
+        "container.clusters.update",
+        "container.operations.get",
+        "container.operations.list",
+        "monitoring.timeSeries.list",
+        "networkconnectivity.internalRanges.create",
+        "networkconnectivity.internalRanges.delete",
+        "networkconnectivity.internalRanges.get",
+        "networkconnectivity.internalRanges.list",
+        "networkconnectivity.internalRanges.update",
+        "networkconnectivity.operations.get",
+        "networkconnectivity.policyBasedRoutes.create",
+        "networkconnectivity.policyBasedRoutes.delete",
+        "networkconnectivity.policyBasedRoutes.get",
+        "networkconnectivity.policyBasedRoutes.list",
+        "resourcemanager.tagKeys.create",
+        "resourcemanager.tagKeys.delete",
+        "resourcemanager.tagKeys.get",
+        "resourcemanager.tagKeys.list",
+        "resourcemanager.tagValueBindings.create",
+        "resourcemanager.tagValueBindings.delete",
+        "resourcemanager.tagValues.create",
+        "resourcemanager.tagValues.delete",
+        "resourcemanager.tagValues.get",
+        "resourcemanager.tagValues.list",
+        "serviceusage.catalogs.listMembers",
+        "serviceusage.consumerpolicy.analyze",
+        "serviceusage.consumerpolicy.get",
+        "serviceusage.effectivepolicy.get",
+        "serviceusage.groups.list",
+        "serviceusage.groups.listExpandedMembers",
+        "serviceusage.groups.listMembers",
+        "serviceusage.quotas.get",
+        "serviceusage.services.get",
+        "serviceusage.services.list",
+        "serviceusage.services.listApis",
+        "serviceusage.services.listDependentServices",
+        "serviceusage.services.use",
+        "serviceusage.values.test"
       ],
       "etag": "AA=="
     },
@@ -112558,10 +112694,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -112832,10 +112964,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -113159,10 +113287,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -113433,10 +113557,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -113748,10 +113868,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -114022,10 +114138,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -114343,10 +114455,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -114617,10 +114725,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -114941,10 +115045,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -115215,10 +115315,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -115529,10 +115625,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -115803,10 +115895,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -116138,6 +116226,7 @@
         "developerconnect.connections.get",
         "developerconnect.connections.httpProxyRead",
         "developerconnect.connections.httpProxyWrite",
+        "developerconnect.connections.use",
         "developerconnect.gitRepositoryLinks.get",
         "developerconnect.operations.get"
       ],
@@ -116160,6 +116249,8 @@
         "geminidataanalytics.locations.chat",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "geminidataanalytics.operations.cancel",
         "geminidataanalytics.operations.delete",
@@ -116178,6 +116269,8 @@
       "included_permissions": [
         "geminidataanalytics.dataAgents.create",
         "geminidataanalytics.locations.chat",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.operations.get"
       ],
       "etag": "AA=="
@@ -116192,6 +116285,8 @@
         "geminidataanalytics.dataAgents.get",
         "geminidataanalytics.dataAgents.list",
         "geminidataanalytics.dataAgents.update",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.operations.get"
       ],
       "etag": "AA=="
@@ -116211,6 +116306,8 @@
         "geminidataanalytics.dataAgents.update",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.operations.cancel",
         "geminidataanalytics.operations.delete",
         "geminidataanalytics.operations.get",
@@ -116225,6 +116322,8 @@
       "stage": "GA",
       "included_permissions": [
         "geminidataanalytics.locations.chat",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent"
       ],
       "etag": "AA=="
@@ -116237,7 +116336,9 @@
       "included_permissions": [
         "geminidataanalytics.dataAgents.chat",
         "geminidataanalytics.dataAgents.get",
-        "geminidataanalytics.dataAgents.list"
+        "geminidataanalytics.dataAgents.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext"
       ],
       "etag": "AA=="
     },
@@ -116257,7 +116358,9 @@
       "title": "Gemini Data Analytics Query Data User",
       "description": "Access to use Gemini Data Analytics query data.",
       "stage": "BETA",
-      "included_permissions": [],
+      "included_permissions": [
+        "geminidataanalytics.locations.queryData"
+      ],
       "etag": "AA=="
     },
     {
@@ -116273,6 +116376,8 @@
         "geminidataanalytics.locations.chat",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "geminidataanalytics.operations.get",
         "geminidataanalytics.operations.list",
@@ -119764,6 +119869,7 @@
         "container.operations.list",
         "container.pods.get",
         "container.pods.list",
+        "container.statefulSets.get",
         "container.thirdPartyObjects.create",
         "container.thirdPartyObjects.delete",
         "container.thirdPartyObjects.get",
@@ -120312,11 +120418,7 @@
         "aiplatform.agentExamples.list",
         "aiplatform.agentExamples.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -120342,6 +120444,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -120353,6 +120458,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
         "aiplatform.contexts.addContextChildren",
@@ -120568,11 +120678,21 @@
         "aiplatform.locations.evaluateInstances",
         "aiplatform.locations.get",
         "aiplatform.locations.list",
+        "aiplatform.memories.create",
+        "aiplatform.memories.delete",
+        "aiplatform.memories.generate",
+        "aiplatform.memories.get",
+        "aiplatform.memories.list",
+        "aiplatform.memories.retrieve",
+        "aiplatform.memories.update",
         "aiplatform.memoryBanks.create",
         "aiplatform.memoryBanks.delete",
         "aiplatform.memoryBanks.get",
         "aiplatform.memoryBanks.list",
         "aiplatform.memoryBanks.update",
+        "aiplatform.memoryRevisions.get",
+        "aiplatform.memoryRevisions.list",
+        "aiplatform.memoryRevisions.rollback",
         "aiplatform.metadataSchemas.create",
         "aiplatform.metadataSchemas.delete",
         "aiplatform.metadataSchemas.get",
@@ -120701,7 +120821,14 @@
         "aiplatform.semanticGovernancePolicies.update",
         "aiplatform.semanticGovernancePolicyEngine.get",
         "aiplatform.semanticGovernancePolicyEngine.update",
+        "aiplatform.sessionEvents.append",
+        "aiplatform.sessionEvents.list",
+        "aiplatform.sessions.create",
+        "aiplatform.sessions.delete",
+        "aiplatform.sessions.get",
+        "aiplatform.sessions.list",
         "aiplatform.sessions.run",
+        "aiplatform.sessions.update",
         "aiplatform.specialistPools.create",
         "aiplatform.specialistPools.delete",
         "aiplatform.specialistPools.get",
@@ -120712,12 +120839,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -120954,9 +121075,13 @@
         "cloudsql.instances.login",
         "cloudsql.users.list",
         "compute.machineTypes.get",
+        "compute.networks.get",
+        "compute.networks.list",
         "compute.projects.get",
         "compute.regions.get",
         "compute.regions.list",
+        "compute.subnetworks.get",
+        "compute.subnetworks.list",
         "compute.zones.get",
         "compute.zones.list",
         "databasesconsole.locations.get",
@@ -121088,6 +121213,7 @@
         "developerconnect.connections.list",
         "developerconnect.connections.listEffectiveTags",
         "developerconnect.connections.listTagBindings",
+        "developerconnect.connections.use",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
         "developerconnect.gitRepositoryLinks.addPullRequestReviewComment",
         "developerconnect.gitRepositoryLinks.diffCommit",
@@ -121103,6 +121229,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.locations.get",
         "developerconnect.locations.list",
         "developerconnect.operations.get",
@@ -121183,6 +121310,8 @@
         "geminidataanalytics.dataAgents.get",
         "geminidataanalytics.dataAgents.list",
         "geminidataanalytics.locations.chat",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "iam.serviceAccounts.actAs",
         "iam.serviceAccounts.get",
@@ -123446,6 +123575,7 @@
         "developerconnect.connections.processGitHubAppCreationCallback",
         "developerconnect.connections.processGitHubOAuthCallback",
         "developerconnect.connections.update",
+        "developerconnect.connections.use",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
         "developerconnect.gitRepositoryLinks.addPullRequestReviewComment",
         "developerconnect.gitRepositoryLinks.create",
@@ -123463,6 +123593,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.locations.get",
         "developerconnect.locations.list",
         "developerconnect.operations.cancel",
@@ -126202,11 +126333,7 @@
         "aiplatform.agentExamples.list",
         "aiplatform.agentExamples.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -126232,6 +126359,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -126244,6 +126374,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.consents.update",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
@@ -126641,12 +126776,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -126819,6 +126948,8 @@
         "compute.regions.list",
         "compute.reservations.get",
         "compute.reservations.list",
+        "compute.subnetworks.get",
+        "compute.subnetworks.list",
         "compute.zones.get",
         "compute.zones.list",
         "container.apiServices.create",
@@ -127587,6 +127718,8 @@
         "run.workerpools.sshRead",
         "run.workerpools.sshRoot",
         "run.workerpools.update",
+        "serviceusage.services.get",
+        "serviceusage.services.list",
         "stackdriver.projects.get",
         "stackdriver.resourceMetadata.list",
         "storage.folders.create",
@@ -129646,8 +129779,10 @@
         "aiplatform.annotations.list",
         "aiplatform.apps.list",
         "aiplatform.artifacts.list",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.list",
         "aiplatform.cachedContents.list",
+        "aiplatform.claudeFiles.list",
         "aiplatform.contexts.list",
         "aiplatform.customJobs.list",
         "aiplatform.dataItems.list",
@@ -129874,7 +130009,6 @@
         "apim.observationSources.list",
         "apim.operations.list",
         "appengine.instances.list",
-        "appengine.memcache.list",
         "appengine.operations.list",
         "appengine.services.list",
         "appengine.versions.list",
@@ -131851,9 +131985,6 @@
         "notebooks.instances.setIamPolicy",
         "notebooks.locations.list",
         "notebooks.operations.list",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
-        "notebooks.runtimes.setIamPolicy",
         "notebooks.schedules.getIamPolicy",
         "notebooks.schedules.list",
         "notebooks.schedules.setIamPolicy",
@@ -132310,6 +132441,7 @@
         "serviceextensions.locations.list",
         "servicehealth.artifacts.list",
         "servicehealth.events.list",
+        "servicehealth.impacts.list",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.list",
         "servicehealth.organizationImpacts.list",
@@ -132605,9 +132737,11 @@
         "aiplatform.apps.list",
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.get",
         "aiplatform.batchPredictionJobs.list",
         "aiplatform.cachedContents.list",
+        "aiplatform.claudeFiles.list",
         "aiplatform.contexts.list",
         "aiplatform.customJobs.get",
         "aiplatform.customJobs.list",
@@ -132837,7 +132971,6 @@
         "apim.observationSources.list",
         "apim.operations.list",
         "appengine.instances.list",
-        "appengine.memcache.list",
         "appengine.operations.list",
         "appengine.services.list",
         "appengine.versions.list",
@@ -133440,10 +133573,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -133714,10 +133843,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -135933,8 +136058,6 @@
         "notebooks.instances.listTagBindings",
         "notebooks.locations.list",
         "notebooks.operations.list",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
         "notebooks.schedules.getIamPolicy",
         "notebooks.schedules.list",
         "observability.analyticsViews.list",
@@ -136516,6 +136639,7 @@
         "serviceextensions.locations.list",
         "servicehealth.artifacts.list",
         "servicehealth.events.list",
+        "servicehealth.impacts.list",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.list",
         "servicehealth.organizationImpacts.list",
@@ -136837,8 +136961,10 @@
         "aiplatform.annotations.list",
         "aiplatform.apps.list",
         "aiplatform.artifacts.list",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.list",
         "aiplatform.cachedContents.list",
+        "aiplatform.claudeFiles.list",
         "aiplatform.contexts.list",
         "aiplatform.customJobs.list",
         "aiplatform.dataItems.list",
@@ -137045,7 +137171,6 @@
         "apim.observationSources.list",
         "apim.operations.list",
         "appengine.instances.list",
-        "appengine.memcache.list",
         "appengine.operations.list",
         "appengine.services.list",
         "appengine.versions.list",
@@ -138788,8 +138913,6 @@
         "notebooks.instances.list",
         "notebooks.locations.list",
         "notebooks.operations.list",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
         "notebooks.schedules.getIamPolicy",
         "notebooks.schedules.list",
         "observability.analyticsViews.list",
@@ -139207,6 +139330,7 @@
         "serviceextensions.locations.list",
         "servicehealth.artifacts.list",
         "servicehealth.events.list",
+        "servicehealth.impacts.list",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.list",
         "servicehealth.organizationImpacts.list",
@@ -139856,10 +139980,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -140130,10 +140250,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -141473,9 +141589,6 @@
         "aiplatform.agentAnomalyDetectionScopes.list",
         "aiplatform.agentExamples.get",
         "aiplatform.agentExamples.list",
-        "aiplatform.agents.get",
-        "aiplatform.agents.getIamPolicy",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
@@ -141490,11 +141603,16 @@
         "aiplatform.apps.list",
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.get",
         "aiplatform.batchPredictionJobs.list",
         "aiplatform.cacheConfigs.get",
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.contexts.get",
         "aiplatform.contexts.list",
@@ -141670,8 +141788,6 @@
         "aiplatform.specialistPools.list",
         "aiplatform.studies.get",
         "aiplatform.studies.list",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
         "aiplatform.tensorboardExperiments.get",
         "aiplatform.tensorboardExperiments.list",
         "aiplatform.tensorboardRuns.get",
@@ -141978,8 +142094,6 @@
         "appengine.instances.get",
         "appengine.instances.list",
         "appengine.memcache.get",
-        "appengine.memcache.getKey",
-        "appengine.memcache.list",
         "appengine.operations.get",
         "appengine.operations.list",
         "appengine.runtimes.actAsAdmin",
@@ -143096,10 +143210,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -143370,10 +143480,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -145908,6 +146014,8 @@
         "geminidataanalytics.locations.chat",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "geminidataanalytics.operations.get",
         "geminidataanalytics.operations.list",
@@ -146217,9 +146325,6 @@
         "integrations.suspensions.list",
         "integrations.templates.get",
         "integrations.templates.list",
-        "integrations.templates.share",
-        "integrations.templates.unshare",
-        "integrations.templates.use",
         "integrations.testCases.get",
         "integrations.testCases.list",
         "issuerswitch.accountManagerTransactions.list",
@@ -146839,9 +146944,6 @@
         "notebooks.locations.list",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
         "notebooks.schedules.get",
         "notebooks.schedules.getIamPolicy",
         "notebooks.schedules.list",
@@ -147784,6 +147886,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -150048,9 +150152,6 @@
         "integrations.suspensions.list",
         "integrations.templates.get",
         "integrations.templates.list",
-        "integrations.templates.share",
-        "integrations.templates.unshare",
-        "integrations.templates.use",
         "integrations.testCases.get",
         "integrations.testCases.list",
         "resourcemanager.projects.get",
@@ -154297,6 +154398,28 @@
         "mcp.tools.call",
         "resourcemanager.projects.get",
         "resourcemanager.projects.list"
+      ],
+      "etag": "AA=="
+    },
+    {
+      "name": "roles/mcptoolbox.serviceAgent",
+      "title": "MCP Toolbox Service Agent",
+      "description": "Grants MCP Toolbox Service Agent permissions required to manage resources in the consumer project.",
+      "stage": "GA",
+      "included_permissions": [
+        "agentregistry.mcpServers.get",
+        "agentregistry.mcpServers.list",
+        "agentregistry.operations.get",
+        "agentregistry.services.create",
+        "agentregistry.services.delete",
+        "agentregistry.services.get",
+        "agentregistry.services.update",
+        "iam.serviceAccounts.get",
+        "modelarmor.floorSettings.computeEffectiveFloorSetting",
+        "modelarmor.floorSettings.get",
+        "resourcemanager.projects.get",
+        "serviceusage.services.get",
+        "serviceusage.services.use"
       ],
       "etag": "AA=="
     },
@@ -160801,19 +160924,6 @@
         "notebooks.operations.delete",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.create",
-        "notebooks.runtimes.delete",
-        "notebooks.runtimes.diagnose",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
-        "notebooks.runtimes.reset",
-        "notebooks.runtimes.setIamPolicy",
-        "notebooks.runtimes.start",
-        "notebooks.runtimes.stop",
-        "notebooks.runtimes.switch",
-        "notebooks.runtimes.update",
-        "notebooks.runtimes.upgrade",
         "notebooks.schedules.create",
         "notebooks.schedules.delete",
         "notebooks.schedules.get",
@@ -161324,18 +161434,6 @@
         "notebooks.operations.delete",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.create",
-        "notebooks.runtimes.delete",
-        "notebooks.runtimes.diagnose",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
-        "notebooks.runtimes.reset",
-        "notebooks.runtimes.start",
-        "notebooks.runtimes.stop",
-        "notebooks.runtimes.switch",
-        "notebooks.runtimes.update",
-        "notebooks.runtimes.upgrade",
         "notebooks.schedules.create",
         "notebooks.schedules.delete",
         "notebooks.schedules.get",
@@ -162547,19 +162645,6 @@
         "notebooks.operations.delete",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.create",
-        "notebooks.runtimes.delete",
-        "notebooks.runtimes.diagnose",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
-        "notebooks.runtimes.reset",
-        "notebooks.runtimes.setIamPolicy",
-        "notebooks.runtimes.start",
-        "notebooks.runtimes.stop",
-        "notebooks.runtimes.switch",
-        "notebooks.runtimes.update",
-        "notebooks.runtimes.upgrade",
         "notebooks.schedules.create",
         "notebooks.schedules.delete",
         "notebooks.schedules.get",
@@ -163046,9 +163131,6 @@
         "notebooks.locations.list",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
         "notebooks.schedules.get",
         "notebooks.schedules.getIamPolicy",
         "notebooks.schedules.list",
@@ -163545,10 +163627,6 @@
         "notebooks.locations.list",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.create",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
         "notebooks.schedules.create",
         "notebooks.schedules.get",
         "notebooks.schedules.getIamPolicy",
@@ -164278,19 +164356,6 @@
         "notebooks.operations.delete",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.create",
-        "notebooks.runtimes.delete",
-        "notebooks.runtimes.diagnose",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
-        "notebooks.runtimes.reset",
-        "notebooks.runtimes.setIamPolicy",
-        "notebooks.runtimes.start",
-        "notebooks.runtimes.stop",
-        "notebooks.runtimes.switch",
-        "notebooks.runtimes.update",
-        "notebooks.runtimes.upgrade",
         "notebooks.schedules.create",
         "notebooks.schedules.delete",
         "notebooks.schedules.get",
@@ -164781,9 +164846,6 @@
         "notebooks.locations.list",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
         "notebooks.schedules.get",
         "notebooks.schedules.getIamPolicy",
         "notebooks.schedules.list",
@@ -166804,14 +166866,7 @@
         "aiplatform.agentMemories.undelete",
         "aiplatform.agentMemories.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.getIamPolicy",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.suspend",
-        "aiplatform.agents.unsuspend",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -166837,6 +166892,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -166849,6 +166907,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.consents.update",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
@@ -167246,12 +167309,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -167927,8 +167984,6 @@
         "appengine.memcache.addKey",
         "appengine.memcache.flush",
         "appengine.memcache.get",
-        "appengine.memcache.getKey",
-        "appengine.memcache.list",
         "appengine.memcache.update",
         "appengine.operations.get",
         "appengine.operations.list",
@@ -167941,7 +167996,6 @@
         "appengine.versions.delete",
         "appengine.versions.exportAppImage",
         "appengine.versions.get",
-        "appengine.versions.getFileContents",
         "appengine.versions.list",
         "appengine.versions.update",
         "apphub.applications.create",
@@ -170131,10 +170185,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -170405,10 +170455,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -174467,6 +174513,7 @@
         "developerconnect.connections.processGitHubAppCreationCallback",
         "developerconnect.connections.processGitHubOAuthCallback",
         "developerconnect.connections.update",
+        "developerconnect.connections.use",
         "developerconnect.deploymentEvents.get",
         "developerconnect.deploymentEvents.list",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
@@ -174488,6 +174535,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.insightsConfigs.create",
         "developerconnect.insightsConfigs.delete",
         "developerconnect.insightsConfigs.get",
@@ -176065,6 +176113,8 @@
         "geminidataanalytics.locations.chat",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "geminidataanalytics.operations.cancel",
         "geminidataanalytics.operations.delete",
@@ -178186,19 +178236,6 @@
         "notebooks.operations.delete",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.create",
-        "notebooks.runtimes.delete",
-        "notebooks.runtimes.diagnose",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
-        "notebooks.runtimes.reset",
-        "notebooks.runtimes.setIamPolicy",
-        "notebooks.runtimes.start",
-        "notebooks.runtimes.stop",
-        "notebooks.runtimes.switch",
-        "notebooks.runtimes.update",
-        "notebooks.runtimes.upgrade",
         "notebooks.schedules.create",
         "notebooks.schedules.delete",
         "notebooks.schedules.get",
@@ -179998,6 +180035,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -182731,9 +182770,6 @@
         "aiplatform.agentAnomalyDetectionScopes.list",
         "aiplatform.agentExamples.get",
         "aiplatform.agentExamples.list",
-        "aiplatform.agents.get",
-        "aiplatform.agents.getIamPolicy",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
@@ -182748,11 +182784,16 @@
         "aiplatform.apps.list",
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.get",
         "aiplatform.batchPredictionJobs.list",
         "aiplatform.cacheConfigs.get",
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.contexts.get",
         "aiplatform.contexts.list",
@@ -182928,8 +182969,6 @@
         "aiplatform.specialistPools.list",
         "aiplatform.studies.get",
         "aiplatform.studies.list",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
         "aiplatform.tensorboardExperiments.get",
         "aiplatform.tensorboardExperiments.list",
         "aiplatform.tensorboardRuns.get",
@@ -183236,8 +183275,6 @@
         "appengine.instances.get",
         "appengine.instances.list",
         "appengine.memcache.get",
-        "appengine.memcache.getKey",
-        "appengine.memcache.list",
         "appengine.operations.get",
         "appengine.operations.list",
         "appengine.runtimes.actAsAdmin",
@@ -186700,6 +186737,8 @@
         "geminidataanalytics.locations.chat",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "geminidataanalytics.operations.get",
         "geminidataanalytics.operations.list",
@@ -187009,9 +187048,6 @@
         "integrations.suspensions.list",
         "integrations.templates.get",
         "integrations.templates.list",
-        "integrations.templates.share",
-        "integrations.templates.unshare",
-        "integrations.templates.use",
         "integrations.testCases.get",
         "integrations.testCases.list",
         "issuerswitch.accountManagerTransactions.list",
@@ -187631,9 +187667,6 @@
         "notebooks.locations.list",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
         "notebooks.schedules.get",
         "notebooks.schedules.getIamPolicy",
         "notebooks.schedules.list",
@@ -188576,6 +188609,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -236308,6 +236343,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/discoveryengine.serviceAgent",
+          "title": "Discovery Engine Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
           "stage": "GA"
@@ -236373,6 +236413,11 @@
         {
           "name": "roles/aiplatform.serviceAgent",
           "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/discoveryengine.serviceAgent",
+          "title": "Discovery Engine Service Agent",
           "stage": "GA"
         },
         {
@@ -236620,6 +236665,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
           "stage": "GA"
@@ -236705,6 +236755,11 @@
         {
           "name": "roles/iam.supportUser",
           "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
           "stage": "GA"
         },
         {
@@ -236942,6 +236997,11 @@
         {
           "name": "roles/iam.supportUser",
           "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
           "stage": "GA"
         },
         {
@@ -237227,6 +237287,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
           "stage": "GA"
@@ -237267,6 +237332,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
           "stage": "GA"
         },
         {
@@ -237325,6 +237395,11 @@
         {
           "name": "roles/iam.supportUser",
           "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
           "stage": "GA"
         },
         {
@@ -237456,6 +237531,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
           "stage": "GA"
         },
         {
@@ -239233,26 +239313,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.dataScientist",
-          "title": "Data Scientist",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.mlEngineer",
-          "title": "ML Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/visualinspection.serviceAgent",
           "title": "Visual Inspection AI Service Agent",
           "stage": "GA"
@@ -239331,46 +239391,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.dataScientist",
-          "title": "Data Scientist",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.mlEngineer",
-          "title": "ML Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
-          "stage": "GA"
-        },
-        {
           "name": "roles/viewer",
           "title": "Viewer (Legacy)",
           "stage": "GA"
@@ -239414,11 +239434,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/iam.securityAdmin",
           "title": "Security Admin",
           "stage": "GA"
@@ -239431,21 +239446,6 @@
         {
           "name": "roles/iam.securityReviewer",
           "title": "Security Reviewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
           "stage": "GA"
         },
         {
@@ -239532,34 +239532,9 @@
           "stage": "GA"
         },
         {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/geminicloudassist.user",
           "title": "Gemini Cloud Assist User",
           "stage": "BETA"
-        },
-        {
-          "name": "roles/iam.dataScientist",
-          "title": "Data Scientist",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.mlEngineer",
-          "title": "ML Engineer",
-          "stage": "GA"
         },
         {
           "name": "roles/iam.securityAdmin",
@@ -239574,21 +239549,6 @@
         {
           "name": "roles/iam.securityReviewer",
           "title": "Security Reviewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
           "stage": "GA"
         },
         {
@@ -239746,11 +239706,6 @@
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
           "stage": "BETA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
         }
       ]
     },
@@ -239769,11 +239724,6 @@
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
           "stage": "BETA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
         }
       ]
     },
@@ -239821,26 +239771,6 @@
         {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.dataScientist",
-          "title": "Data Scientist",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.mlEngineer",
-          "title": "ML Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -242101,6 +242031,145 @@
       ]
     },
     {
+      "name": "aiplatform.backtests.create",
+      "service": "aiplatform",
+      "resource": "backtests",
+      "action": "create",
+      "granted_by_roles": [
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
+      "name": "aiplatform.backtests.get",
+      "service": "aiplatform",
+      "resource": "backtests",
+      "action": "get",
+      "granted_by_roles": [
+        {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.supportUser",
+          "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/reader",
+          "title": "Reader",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
+      "name": "aiplatform.backtests.list",
+      "service": "aiplatform",
+      "resource": "backtests",
+      "action": "list",
+      "granted_by_roles": [
+        {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.securityAdmin",
+          "title": "Security Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.securityAuditor",
+          "title": "Security Auditor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.securityReviewer",
+          "title": "Security Reviewer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.supportUser",
+          "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/reader",
+          "title": "Reader",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
       "name": "aiplatform.batchPredictionJobs.cancel",
       "service": "aiplatform",
       "resource": "batchPredictionJobs",
@@ -243182,6 +243251,221 @@
         {
           "name": "roles/writer",
           "title": "Writer",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
+      "name": "aiplatform.claudeFiles.create",
+      "service": "aiplatform",
+      "resource": "claudeFiles",
+      "action": "create",
+      "granted_by_roles": [
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
+      "name": "aiplatform.claudeFiles.delete",
+      "service": "aiplatform",
+      "resource": "claudeFiles",
+      "action": "delete",
+      "granted_by_roles": [
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
+      "name": "aiplatform.claudeFiles.download",
+      "service": "aiplatform",
+      "resource": "claudeFiles",
+      "action": "download",
+      "granted_by_roles": [
+        {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.supportUser",
+          "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/reader",
+          "title": "Reader",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
+      "name": "aiplatform.claudeFiles.get",
+      "service": "aiplatform",
+      "resource": "claudeFiles",
+      "action": "get",
+      "granted_by_roles": [
+        {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.supportUser",
+          "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/reader",
+          "title": "Reader",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
+      "name": "aiplatform.claudeFiles.list",
+      "service": "aiplatform",
+      "resource": "claudeFiles",
+      "action": "list",
+      "granted_by_roles": [
+        {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.securityAdmin",
+          "title": "Security Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.securityAuditor",
+          "title": "Security Auditor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.securityReviewer",
+          "title": "Security Reviewer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.supportUser",
+          "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/reader",
+          "title": "Reader",
           "stage": "GA"
         }
       ]
@@ -263559,6 +263843,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.mlEngineer",
           "title": "ML Engineer",
           "stage": "GA"
@@ -263614,6 +263903,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -263675,6 +263969,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.mlEngineer",
           "title": "ML Engineer",
           "stage": "GA"
@@ -263728,8 +264027,23 @@
           "stage": "GA"
         },
         {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -263801,8 +264115,23 @@
           "stage": "GA"
         },
         {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -263894,6 +264223,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.mlEngineer",
           "title": "ML Engineer",
           "stage": "GA"
@@ -263964,6 +264298,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -264480,8 +264819,23 @@
           "stage": "GA"
         },
         {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -264548,8 +264902,23 @@
           "stage": "GA"
         },
         {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -264633,6 +265002,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -277890,6 +278264,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.mlEngineer",
           "title": "ML Engineer",
           "stage": "GA"
@@ -277948,8 +278327,23 @@
           "stage": "GA"
         },
         {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -278046,6 +278440,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.mlEngineer",
           "title": "ML Engineer",
           "stage": "GA"
@@ -278109,6 +278508,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.mlEngineer",
           "title": "ML Engineer",
           "stage": "GA"
@@ -278167,8 +278571,23 @@
           "stage": "GA"
         },
         {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -278245,8 +278664,23 @@
           "stage": "GA"
         },
         {
+          "name": "roles/dlp.orgdriver",
+          "title": "DLP Organization Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dlp.projectdriver",
+          "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -278413,6 +278847,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -279339,26 +279778,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.dataScientist",
-          "title": "Data Scientist",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.mlEngineer",
-          "title": "ML Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/visualinspection.serviceAgent",
           "title": "Visual Inspection AI Service Agent",
           "stage": "GA"
@@ -279414,26 +279833,6 @@
         {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.dataScientist",
-          "title": "Data Scientist",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.mlEngineer",
-          "title": "ML Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -279500,26 +279899,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.dataScientist",
-          "title": "Data Scientist",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.mlEngineer",
-          "title": "ML Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/visualinspection.serviceAgent",
           "title": "Visual Inspection AI Service Agent",
           "stage": "GA"
@@ -279580,46 +279959,6 @@
         {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.dataScientist",
-          "title": "Data Scientist",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.mlEngineer",
-          "title": "ML Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
           "stage": "GA"
         },
         {
@@ -279691,31 +280030,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.dataScientist",
-          "title": "Data Scientist",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.mlEngineer",
-          "title": "ML Engineer",
-          "stage": "GA"
-        },
-        {
           "name": "roles/iam.securityAdmin",
           "title": "Security Admin",
           "stage": "GA"
@@ -279728,21 +280042,6 @@
         {
           "name": "roles/iam.securityReviewer",
           "title": "Security Reviewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
           "stage": "GA"
         },
         {
@@ -279806,26 +280105,6 @@
         {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.dataScientist",
-          "title": "Data Scientist",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.mlEngineer",
-          "title": "ML Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -323087,26 +323366,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
-          "stage": "GA"
-        },
-        {
           "name": "roles/viewer",
           "title": "Viewer (Legacy)",
           "stage": "GA"
@@ -323142,41 +323401,6 @@
         {
           "name": "roles/appengine.viewer",
           "title": "App Engine Service Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.securityAdmin",
-          "title": "Security Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.securityReviewer",
-          "title": "Security Reviewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
           "stage": "GA"
         },
         {
@@ -324146,11 +324370,6 @@
         {
           "name": "roles/appengine.codeViewer",
           "title": "App Engine Code Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         }
       ]
@@ -488178,66 +488397,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationAdmin",
-          "title": "Gemini Cloud Assist Investigation Admin",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationCreator",
-          "title": "Gemini Cloud Assist Investigation Creator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationEditor",
-          "title": "Gemini Cloud Assist Investigation Editor",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationOwner",
-          "title": "Gemini Cloud Assist Investigation Owner",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationUser",
-          "title": "Gemini Cloud Assist Investigation User",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationViewer",
-          "title": "Gemini Cloud Assist Investigation Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.siteReliabilityEngineer",
-          "title": "Site Reliability Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/riskmanager.serviceAgent",
           "title": "Risk Manager Service Agent",
           "stage": "GA"
@@ -488308,66 +488467,6 @@
         {
           "name": "roles/cloudsecuritycompliance.serviceAgent",
           "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationAdmin",
-          "title": "Gemini Cloud Assist Investigation Admin",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationCreator",
-          "title": "Gemini Cloud Assist Investigation Creator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationEditor",
-          "title": "Gemini Cloud Assist Investigation Editor",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationOwner",
-          "title": "Gemini Cloud Assist Investigation Owner",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationUser",
-          "title": "Gemini Cloud Assist Investigation User",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationViewer",
-          "title": "Gemini Cloud Assist Investigation Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.siteReliabilityEngineer",
-          "title": "Site Reliability Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -488444,66 +488543,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationAdmin",
-          "title": "Gemini Cloud Assist Investigation Admin",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationCreator",
-          "title": "Gemini Cloud Assist Investigation Creator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationEditor",
-          "title": "Gemini Cloud Assist Investigation Editor",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationOwner",
-          "title": "Gemini Cloud Assist Investigation Owner",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationUser",
-          "title": "Gemini Cloud Assist Investigation User",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationViewer",
-          "title": "Gemini Cloud Assist Investigation Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.siteReliabilityEngineer",
-          "title": "Site Reliability Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/riskmanager.serviceAgent",
           "title": "Risk Manager Service Agent",
           "stage": "GA"
@@ -488574,66 +488613,6 @@
         {
           "name": "roles/cloudsecuritycompliance.serviceAgent",
           "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationAdmin",
-          "title": "Gemini Cloud Assist Investigation Admin",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationCreator",
-          "title": "Gemini Cloud Assist Investigation Creator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationEditor",
-          "title": "Gemini Cloud Assist Investigation Editor",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationOwner",
-          "title": "Gemini Cloud Assist Investigation Owner",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationUser",
-          "title": "Gemini Cloud Assist Investigation User",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationViewer",
-          "title": "Gemini Cloud Assist Investigation Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.siteReliabilityEngineer",
-          "title": "Site Reliability Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -525395,66 +525374,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationAdmin",
-          "title": "Gemini Cloud Assist Investigation Admin",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationCreator",
-          "title": "Gemini Cloud Assist Investigation Creator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationEditor",
-          "title": "Gemini Cloud Assist Investigation Editor",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationOwner",
-          "title": "Gemini Cloud Assist Investigation Owner",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationUser",
-          "title": "Gemini Cloud Assist Investigation User",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationViewer",
-          "title": "Gemini Cloud Assist Investigation Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.siteReliabilityEngineer",
-          "title": "Site Reliability Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/riskmanager.serviceAgent",
           "title": "Risk Manager Service Agent",
           "stage": "GA"
@@ -525525,66 +525444,6 @@
         {
           "name": "roles/cloudsecuritycompliance.serviceAgent",
           "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationAdmin",
-          "title": "Gemini Cloud Assist Investigation Admin",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationCreator",
-          "title": "Gemini Cloud Assist Investigation Creator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationEditor",
-          "title": "Gemini Cloud Assist Investigation Editor",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationOwner",
-          "title": "Gemini Cloud Assist Investigation Owner",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationUser",
-          "title": "Gemini Cloud Assist Investigation User",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationViewer",
-          "title": "Gemini Cloud Assist Investigation Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.siteReliabilityEngineer",
-          "title": "Site Reliability Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -525661,66 +525520,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationAdmin",
-          "title": "Gemini Cloud Assist Investigation Admin",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationCreator",
-          "title": "Gemini Cloud Assist Investigation Creator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationEditor",
-          "title": "Gemini Cloud Assist Investigation Editor",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationOwner",
-          "title": "Gemini Cloud Assist Investigation Owner",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationUser",
-          "title": "Gemini Cloud Assist Investigation User",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationViewer",
-          "title": "Gemini Cloud Assist Investigation Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.siteReliabilityEngineer",
-          "title": "Site Reliability Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/riskmanager.serviceAgent",
           "title": "Risk Manager Service Agent",
           "stage": "GA"
@@ -525791,66 +525590,6 @@
         {
           "name": "roles/cloudsecuritycompliance.serviceAgent",
           "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.orgdriver",
-          "title": "DLP Organization Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/dlp.projectdriver",
-          "title": "DLP Project Data Profiles Driver",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationAdmin",
-          "title": "Gemini Cloud Assist Investigation Admin",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationCreator",
-          "title": "Gemini Cloud Assist Investigation Creator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationEditor",
-          "title": "Gemini Cloud Assist Investigation Editor",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationOwner",
-          "title": "Gemini Cloud Assist Investigation Owner",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationUser",
-          "title": "Gemini Cloud Assist Investigation User",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/geminicloudassist.investigationViewer",
-          "title": "Gemini Cloud Assist Investigation Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.siteReliabilityEngineer",
-          "title": "Site Reliability Engineer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -539114,6 +538853,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -573531,6 +573275,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.databasesAdmin",
           "title": "Databases Admin",
           "stage": "GA"
@@ -573666,6 +573415,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -574028,6 +573782,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -574992,6 +574751,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.databasesAdmin",
           "title": "Databases Admin",
           "stage": "GA"
@@ -575693,6 +575457,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -598141,6 +597910,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -598354,6 +598128,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -598544,6 +598323,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -601173,6 +600957,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -601606,6 +601395,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -602454,6 +602248,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -602579,6 +602378,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -605600,6 +605404,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -607924,6 +607733,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -608729,6 +608543,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -610913,6 +610732,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -615341,6 +615165,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -615574,6 +615403,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -615853,6 +615687,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -616103,6 +615942,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -617400,6 +617244,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -622513,6 +622362,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -626622,6 +626476,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -627609,6 +627468,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -629749,6 +629613,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/hypercomputecluster.serviceAgent",
           "title": "Cluster Director Service Agent",
           "stage": "GA"
@@ -631334,6 +631203,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -633963,6 +633837,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -634211,6 +634090,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -634505,6 +634389,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -634730,6 +634619,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -635357,6 +635251,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -635492,6 +635391,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -635894,6 +635798,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -636185,6 +636094,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -636415,6 +636329,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -637205,6 +637124,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -637669,6 +637593,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -637804,6 +637733,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -637952,6 +637886,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -638639,6 +638578,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -639347,6 +639291,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -639517,6 +639466,11 @@
         {
           "name": "roles/dlp.projectdriver",
           "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -639695,6 +639649,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -640104,6 +640063,11 @@
         {
           "name": "roles/dlp.projectdriver",
           "title": "DLP Project Data Profiles Driver",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -640535,6 +640499,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -642480,6 +642449,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firewallinsights.serviceAgent",
           "title": "Cloud Firewall Insights Service Agent",
           "stage": "GA"
@@ -642765,6 +642739,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -643206,6 +643185,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -645013,6 +644997,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -645439,6 +645428,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -646558,6 +646552,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -667533,6 +667532,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/hypercomputecluster.serviceAgent",
           "title": "Cluster Director Service Agent",
           "stage": "GA"
@@ -667716,6 +667720,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -668050,6 +668059,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/file.serviceAgent",
           "title": "Cloud Filestore Service Agent",
           "stage": "GA"
@@ -668067,6 +668081,11 @@
         {
           "name": "roles/hypercomputecluster.sharedVpcServiceAgent",
           "title": "Cluster Director Shared VPC Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -668844,6 +668863,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firewallinsights.serviceAgent",
           "title": "Cloud Firewall Insights Service Agent",
           "stage": "GA"
@@ -668861,6 +668885,11 @@
         {
           "name": "roles/hypercomputecluster.sharedVpcServiceAgent",
           "title": "Cluster Director Shared VPC Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
           "stage": "GA"
         },
         {
@@ -670012,6 +670041,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -670522,6 +670556,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/hypercomputecluster.serviceAgent",
           "title": "Cluster Director Service Agent",
           "stage": "GA"
@@ -670762,6 +670801,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -681379,6 +681423,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -681582,6 +681631,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -681828,6 +681882,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -683017,6 +683076,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -683132,6 +683196,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -683916,6 +683985,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -684059,6 +684133,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -684240,6 +684319,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -684551,6 +684635,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -685126,6 +685215,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -685221,6 +685315,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -686665,6 +686764,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -686848,6 +686952,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -687072,6 +687181,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -687267,6 +687381,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -687864,6 +687983,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -687954,6 +688078,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -688052,6 +688181,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -692155,6 +692289,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -692588,6 +692727,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -697247,6 +697391,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -698629,6 +698778,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -701595,6 +701749,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -723618,6 +723777,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/hypercomputecluster.serviceAgent",
           "title": "Cluster Director Service Agent",
           "stage": "GA"
@@ -723811,6 +723975,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -724193,6 +724362,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -724208,6 +724382,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.databasesAdmin",
           "title": "Databases Admin",
           "stage": "GA"
@@ -724220,6 +724399,11 @@
         {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
           "stage": "GA"
         },
         {
@@ -724754,6 +724938,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firewallinsights.serviceAgent",
           "title": "Cloud Firewall Insights Service Agent",
           "stage": "GA"
@@ -724774,6 +724963,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.databasesAdmin",
           "title": "Databases Admin",
           "stage": "GA"
@@ -724786,6 +724980,11 @@
         {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
           "stage": "GA"
         },
         {
@@ -725920,6 +726119,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -726175,6 +726379,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -728151,6 +728360,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -728381,6 +728595,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -729754,6 +729973,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -729974,6 +730198,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -739572,6 +739801,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -739910,6 +740144,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -745087,6 +745326,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/genomics.serviceAgent",
           "title": "Genomics Service Agent",
           "stage": "GA"
@@ -745485,6 +745729,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -779623,6 +779872,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/gameservices.serviceAgent",
           "title": "Game Services Service Agent",
           "stage": "GA"
@@ -780403,6 +780657,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -797293,6 +797552,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/gameservices.serviceAgent",
           "title": "Game Services Service Agent",
           "stage": "GA"
@@ -797428,6 +797692,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -812093,6 +812362,11 @@
         {
           "name": "roles/gkebackup.serviceAgent",
           "title": "Backup for GKE Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/hypercomputecluster.serviceAgent",
+          "title": "Cluster Director Service Agent",
           "stage": "GA"
         },
         {
@@ -903013,6 +903287,39 @@
       ]
     },
     {
+      "name": "developerconnect.connections.use",
+      "service": "developerconnect",
+      "resource": "connections",
+      "action": "use",
+      "granted_by_roles": [
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminicodeassistmanagement.serviceAgent",
+          "title": "Gemini Code Assist Management Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.devOps",
+          "title": "Dev Ops",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
       "name": "developerconnect.deploymentEvents.get",
       "service": "developerconnect",
       "resource": "deploymentEvents",
@@ -904916,6 +905223,34 @@
         {
           "name": "roles/writer",
           "title": "Writer",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
+      "name": "developerconnect.gitRepositoryLinks.use",
+      "service": "developerconnect",
+      "resource": "gitRepositoryLinks",
+      "action": "use",
+      "granted_by_roles": [
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.devOps",
+          "title": "Dev Ops",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
           "stage": "GA"
         }
       ]
@@ -927499,6 +927834,11 @@
           "name": "roles/discoveryengine.podcastApiUser",
           "title": "Podcast API User",
           "stage": "BETA"
+        },
+        {
+          "name": "roles/discoveryengine.serviceAgent",
+          "title": "Discovery Engine Service Agent",
+          "stage": "GA"
         },
         {
           "name": "roles/discoveryengine.user",
@@ -1011885,6 +1012225,147 @@
       ]
     },
     {
+      "name": "geminidataanalytics.locations.queryData",
+      "service": "geminidataanalytics",
+      "resource": "locations",
+      "action": "queryData",
+      "granted_by_roles": [
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.admin",
+          "title": "Gemini Data Analytics Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.dataAgentCreator",
+          "title": "Gemini Data Analytics Data Agent Creator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.dataAgentEditor",
+          "title": "Gemini Data Analytics Data Agent Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.dataAgentOwner",
+          "title": "Gemini Data Analytics Data Agent Owner",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.dataAgentStatelessUser",
+          "title": "Gemini Data Analytics Stateless Chat User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.dataAgentUser",
+          "title": "Gemini Data Analytics Data Agent User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.queryDataUser",
+          "title": "Gemini Data Analytics Query Data User",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/geminidataanalytics.viewer",
+          "title": "Gemini Data Analytics Viewer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.supportUser",
+          "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/reader",
+          "title": "Reader",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
+      "name": "geminidataanalytics.locations.suggestContext",
+      "service": "geminidataanalytics",
+      "resource": "locations",
+      "action": "suggestContext",
+      "granted_by_roles": [
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.admin",
+          "title": "Gemini Data Analytics Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.dataAgentCreator",
+          "title": "Gemini Data Analytics Data Agent Creator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.dataAgentEditor",
+          "title": "Gemini Data Analytics Data Agent Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.dataAgentOwner",
+          "title": "Gemini Data Analytics Data Agent Owner",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.dataAgentStatelessUser",
+          "title": "Gemini Data Analytics Stateless Chat User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.dataAgentUser",
+          "title": "Gemini Data Analytics Data Agent User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/geminidataanalytics.viewer",
+          "title": "Gemini Data Analytics Viewer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.dataScientist",
+          "title": "Data Scientist",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.supportUser",
+          "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/reader",
+          "title": "Reader",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
       "name": "geminidataanalytics.locations.useDataEngineeringAgent",
       "service": "geminidataanalytics",
       "resource": "locations",
@@ -1043323,6 +1043804,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/ml.serviceAgent",
           "title": "AI Platform Service Agent",
           "stage": "GA"
@@ -1055324,11 +1055810,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
           "name": "roles/integrations.admin",
           "title": "Integrations Admin",
           "stage": "GA"
@@ -1055344,18 +1055825,8 @@
           "stage": "GA"
         },
         {
-          "name": "roles/integrations.viewer",
-          "title": "Integrations Viewer",
-          "stage": "GA"
-        },
-        {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
           "stage": "GA"
         },
         {
@@ -1055387,11 +1055858,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
           "name": "roles/integrations.admin",
           "title": "Integrations Admin",
           "stage": "GA"
@@ -1055407,18 +1055873,8 @@
           "stage": "GA"
         },
         {
-          "name": "roles/integrations.viewer",
-          "title": "Integrations Viewer",
-          "stage": "GA"
-        },
-        {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
           "stage": "GA"
         },
         {
@@ -1055493,11 +1055949,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
           "name": "roles/integrations.admin",
           "title": "Integrations Admin",
           "stage": "GA"
@@ -1055513,18 +1055964,8 @@
           "stage": "GA"
         },
         {
-          "name": "roles/integrations.viewer",
-          "title": "Integrations Viewer",
-          "stage": "GA"
-        },
-        {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
           "stage": "GA"
         },
         {
@@ -1097762,6 +1098203,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/modelarmor.editor",
           "title": "Model Armor Editor",
           "stage": "GA"
@@ -1097822,6 +1098268,11 @@
         {
           "name": "roles/iam.supportUser",
           "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
           "stage": "GA"
         },
         {
@@ -1108481,6 +1108932,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firebase.admin",
           "title": "Firebase Admin",
           "stage": "GA"
@@ -1116121,6 +1116577,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -1116201,6 +1116662,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1116304,6 +1116770,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1116548,6 +1117019,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/hypercomputecluster.sharedVpcServiceAgent",
           "title": "Cluster Director Shared VPC Service Agent",
           "stage": "GA"
@@ -1116741,6 +1117217,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1118105,6 +1118586,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/hypercomputecluster.sharedVpcServiceAgent",
           "title": "Cluster Director Shared VPC Service Agent",
           "stage": "GA"
@@ -1118466,6 +1118952,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
           "stage": "GA"
@@ -1118536,6 +1119027,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1118629,6 +1119125,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1118860,6 +1119361,11 @@
         {
           "name": "roles/externalexposure.serviceAgent",
           "title": "External Exposure Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1158500,41 +1159006,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.runner",
-          "title": "Notebooks Runner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/writer",
           "title": "Writer",
           "stage": "GA"
@@ -1158550,36 +1159021,6 @@
         {
           "name": "roles/admin",
           "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -1158601,36 +1159042,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/writer",
           "title": "Writer",
           "stage": "GA"
@@ -1158646,61 +1159057,6 @@
         {
           "name": "roles/admin",
           "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyViewer",
-          "title": "Notebooks Legacy Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.runner",
-          "title": "Notebooks Runner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.viewer",
-          "title": "Notebooks Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
           "stage": "GA"
         },
         {
@@ -1158724,76 +1159080,6 @@
         {
           "name": "roles/admin",
           "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.securityAdmin",
-          "title": "Security Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.securityReviewer",
-          "title": "Security Reviewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyViewer",
-          "title": "Notebooks Legacy Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.runner",
-          "title": "Notebooks Runner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.viewer",
-          "title": "Notebooks Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
           "stage": "GA"
         },
         {
@@ -1158825,76 +1159111,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.securityAdmin",
-          "title": "Security Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.securityAuditor",
-          "title": "Security Auditor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.securityReviewer",
-          "title": "Security Reviewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/iam.supportUser",
-          "title": "Support User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyViewer",
-          "title": "Notebooks Legacy Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.runner",
-          "title": "Notebooks Runner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.viewer",
-          "title": "Notebooks Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/reader",
-          "title": "Reader",
-          "stage": "GA"
-        },
-        {
           "name": "roles/viewer",
           "title": "Viewer (Legacy)",
           "stage": "GA"
@@ -1158923,36 +1159139,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/writer",
           "title": "Writer",
           "stage": "GA"
@@ -1158969,31 +1159155,6 @@
           "name": "roles/admin",
           "title": "Admin",
           "stage": "GA"
-        },
-        {
-          "name": "roles/iam.securityAdmin",
-          "title": "Security Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
         }
       ]
     },
@@ -1159006,36 +1159167,6 @@
         {
           "name": "roles/admin",
           "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -1159057,36 +1159188,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/writer",
           "title": "Writer",
           "stage": "GA"
@@ -1159102,36 +1159203,6 @@
         {
           "name": "roles/admin",
           "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -1159153,36 +1159224,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/writer",
           "title": "Writer",
           "stage": "GA"
@@ -1159198,36 +1159239,6 @@
         {
           "name": "roles/admin",
           "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/editor",
-          "title": "Editor (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.admin",
-          "title": "Notebooks Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.editor",
-          "title": "Notebooks Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.legacyAdmin",
-          "title": "Notebooks Legacy Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/notebooks.serviceAgent",
-          "title": "AI Platform Notebooks Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/owner",
-          "title": "Owner (Legacy)",
           "stage": "GA"
         },
         {
@@ -1247539,6 +1247550,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/memcache.admin",
           "title": "Cloud Memorystore Memcached Admin",
           "stage": "GA"
@@ -1258738,6 +1258754,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
           "stage": "GA"
@@ -1258778,6 +1258799,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1258856,6 +1258882,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1259032,6 +1259063,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1259239,6 +1259275,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/hypercomputecluster.serviceAgent",
           "title": "Cluster Director Service Agent",
           "stage": "GA"
@@ -1259317,6 +1259358,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/hypercomputecluster.serviceAgent",
           "title": "Cluster Director Service Agent",
           "stage": "GA"
@@ -1259370,6 +1259416,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
           "stage": "GA"
@@ -1259410,6 +1259461,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1259498,6 +1259554,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1259704,6 +1259765,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1306062,6 +1306128,77 @@
       ]
     },
     {
+      "name": "servicehealth.impacts.get",
+      "service": "servicehealth",
+      "resource": "impacts",
+      "action": "get",
+      "granted_by_roles": [
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.supportUser",
+          "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/reader",
+          "title": "Reader",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
+      "name": "servicehealth.impacts.list",
+      "service": "servicehealth",
+      "resource": "impacts",
+      "action": "list",
+      "granted_by_roles": [
+        {
+          "name": "roles/editor",
+          "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.securityAdmin",
+          "title": "Security Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.securityAuditor",
+          "title": "Security Auditor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.securityReviewer",
+          "title": "Security Reviewer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.supportUser",
+          "title": "Support User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/owner",
+          "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/reader",
+          "title": "Reader",
+          "stage": "GA"
+        }
+      ]
+    },
+    {
       "name": "servicehealth.locations.get",
       "service": "servicehealth",
       "resource": "locations",
@@ -1309748,6 +1309885,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firebase.admin",
           "title": "Firebase Admin",
           "stage": "GA"
@@ -1310693,6 +1310835,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1311676,6 +1311823,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1313184,6 +1313336,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firebase.admin",
           "title": "Firebase Admin",
           "stage": "GA"
@@ -1314174,6 +1314331,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1315180,6 +1315342,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firebase.admin",
           "title": "Firebase Admin",
           "stage": "GA"
@@ -1316160,6 +1316327,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1317327,6 +1317499,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1318572,6 +1318749,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firebase.admin",
           "title": "Firebase Admin",
           "stage": "GA"
@@ -1318692,6 +1318874,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
+          "stage": "GA"
+        },
+        {
           "name": "roles/iam.networkAdmin",
           "title": "Network Administrator",
           "stage": "GA"
@@ -1318759,6 +1318946,11 @@
         {
           "name": "roles/managedkafka.viewer",
           "title": "Managed Kafka Viewer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
           "stage": "GA"
         },
         {
@@ -1319475,6 +1319667,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firebase.admin",
           "title": "Firebase Admin",
           "stage": "GA"
@@ -1319562,6 +1319759,11 @@
         {
           "name": "roles/iam.infrastructureAdmin",
           "title": "Infrastructure Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/iam.mlEngineer",
+          "title": "ML Engineer",
           "stage": "GA"
         },
         {
@@ -1320405,6 +1320607,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1321376,6 +1321583,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firebase.admin",
           "title": "Firebase Admin",
           "stage": "GA"
@@ -1322019,6 +1322231,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/firebase.managementServiceAgent",
           "title": "Firebase Service Management Service Agent",
           "stage": "GA"
@@ -1322181,6 +1322398,11 @@
         {
           "name": "roles/managedflink.serviceAgent",
           "title": "Managed Flink Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/mcptoolbox.serviceAgent",
+          "title": "MCP Toolbox Service Agent",
           "stage": "GA"
         },
         {
@@ -1322879,6 +1323101,11 @@
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/faulttesting.serviceAgent",
+          "title": "Fault Testing Service Agent",
           "stage": "GA"
         },
         {
@@ -1391307,9 +1391534,9 @@
     }
   ],
   "metadata": {
-    "total_roles": 2445,
-    "total_permissions": 14515,
-    "last_updated": "2026-12-11T17:36:27.484179Z",
+    "total_roles": 2447,
+    "total_permissions": 14529,
+    "last_updated": "2026-12-12T16:28:18.924386Z",
     "source": "Google Cloud IAM API"
   }
 }
