@@ -534,14 +534,7 @@
         "aiplatform.agentMemories.undelete",
         "aiplatform.agentMemories.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.getIamPolicy",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.suspend",
-        "aiplatform.agents.unsuspend",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -567,6 +560,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -579,6 +575,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.consents.update",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
@@ -976,12 +977,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -1657,8 +1652,6 @@
         "appengine.memcache.addKey",
         "appengine.memcache.flush",
         "appengine.memcache.get",
-        "appengine.memcache.getKey",
-        "appengine.memcache.list",
         "appengine.memcache.update",
         "appengine.operations.get",
         "appengine.operations.list",
@@ -1671,7 +1664,6 @@
         "appengine.versions.delete",
         "appengine.versions.exportAppImage",
         "appengine.versions.get",
-        "appengine.versions.getFileContents",
         "appengine.versions.list",
         "appengine.versions.update",
         "apphub.applications.create",
@@ -3872,10 +3864,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -4146,10 +4134,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -8208,6 +8192,7 @@
         "developerconnect.connections.processGitHubAppCreationCallback",
         "developerconnect.connections.processGitHubOAuthCallback",
         "developerconnect.connections.update",
+        "developerconnect.connections.use",
         "developerconnect.deploymentEvents.get",
         "developerconnect.deploymentEvents.list",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
@@ -8229,6 +8214,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.insightsConfigs.create",
         "developerconnect.insightsConfigs.delete",
         "developerconnect.insightsConfigs.get",
@@ -9806,6 +9792,8 @@
         "geminidataanalytics.locations.chat",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "geminidataanalytics.operations.cancel",
         "geminidataanalytics.operations.delete",
@@ -11927,19 +11915,6 @@
         "notebooks.operations.delete",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.create",
-        "notebooks.runtimes.delete",
-        "notebooks.runtimes.diagnose",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
-        "notebooks.runtimes.reset",
-        "notebooks.runtimes.setIamPolicy",
-        "notebooks.runtimes.start",
-        "notebooks.runtimes.stop",
-        "notebooks.runtimes.switch",
-        "notebooks.runtimes.update",
-        "notebooks.runtimes.upgrade",
         "notebooks.schedules.create",
         "notebooks.schedules.delete",
         "notebooks.schedules.get",
@@ -13751,6 +13726,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -15164,11 +15141,7 @@
         "aiplatform.agentExamples.list",
         "aiplatform.agentExamples.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -15194,6 +15167,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -15206,6 +15182,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.consents.update",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
@@ -15603,12 +15584,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -15658,6 +15633,11 @@
         "aiplatform.voices.delete",
         "aiplatform.voices.get",
         "aiplatform.voices.list",
+        "cloudkms.keyHandles.create",
+        "cloudkms.keyHandles.get",
+        "cloudkms.keyHandles.list",
+        "cloudkms.operations.get",
+        "cloudkms.projects.showEffectiveAutokeyConfig",
         "resourcemanager.projects.get",
         "resourcemanager.projects.list"
       ],
@@ -15683,7 +15663,7 @@
     {
       "name": "roles/aiplatform.agentsAdmin",
       "title": "Agent Platform Agents Admin Role",
-      "description": "Grants full administrative access to Agent Platform agents, including reading and managing their memories and their access control policies.",
+      "description": "Grants full administrative access to Agent Platform agents and collaborative projects, including reading and managing their memories and their access control policies.",
       "stage": "BETA",
       "included_permissions": [
         "agentidentity.authProviders.get",
@@ -15724,7 +15704,7 @@
     {
       "name": "roles/aiplatform.agentsUser",
       "title": "Agent Platform Agents User Role",
-      "description": "Grants access to view agents and to create, update, cancel, and delete their tasks.",
+      "description": "Grants access to view agents and to create, update, cancel, and delete their tasks, and to work in collaborative projects and their memories.",
       "stage": "BETA",
       "included_permissions": [
         "aiplatform.agents.get",
@@ -15742,7 +15722,7 @@
     {
       "name": "roles/aiplatform.agentsViewer",
       "title": "Agent Platform Agents Viewer Role",
-      "description": "Grants read-only access to Agent Platform agents.",
+      "description": "Grants read-only access to Agent Platform agents and collaborative projects, including project memories.",
       "stage": "BETA",
       "included_permissions": [
         "aiplatform.agents.get",
@@ -15822,6 +15802,11 @@
         "aiplatform.schedules.get",
         "aiplatform.schedules.list",
         "aiplatform.schedules.update",
+        "cloudkms.keyHandles.create",
+        "cloudkms.keyHandles.get",
+        "cloudkms.keyHandles.list",
+        "cloudkms.operations.get",
+        "cloudkms.projects.showEffectiveAutokeyConfig",
         "compute.reservations.get",
         "compute.reservations.list",
         "dataform.commentThreads.create",
@@ -16062,11 +16047,7 @@
         "aiplatform.agentExamples.list",
         "aiplatform.agentExamples.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -16092,6 +16073,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -16103,6 +16087,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
         "aiplatform.contexts.addContextChildren",
@@ -16318,11 +16307,21 @@
         "aiplatform.locations.evaluateInstances",
         "aiplatform.locations.get",
         "aiplatform.locations.list",
+        "aiplatform.memories.create",
+        "aiplatform.memories.delete",
+        "aiplatform.memories.generate",
+        "aiplatform.memories.get",
+        "aiplatform.memories.list",
+        "aiplatform.memories.retrieve",
+        "aiplatform.memories.update",
         "aiplatform.memoryBanks.create",
         "aiplatform.memoryBanks.delete",
         "aiplatform.memoryBanks.get",
         "aiplatform.memoryBanks.list",
         "aiplatform.memoryBanks.update",
+        "aiplatform.memoryRevisions.get",
+        "aiplatform.memoryRevisions.list",
+        "aiplatform.memoryRevisions.rollback",
         "aiplatform.metadataSchemas.create",
         "aiplatform.metadataSchemas.delete",
         "aiplatform.metadataSchemas.get",
@@ -16451,7 +16450,14 @@
         "aiplatform.semanticGovernancePolicies.update",
         "aiplatform.semanticGovernancePolicyEngine.get",
         "aiplatform.semanticGovernancePolicyEngine.update",
+        "aiplatform.sessionEvents.append",
+        "aiplatform.sessionEvents.list",
+        "aiplatform.sessions.create",
+        "aiplatform.sessions.delete",
+        "aiplatform.sessions.get",
+        "aiplatform.sessions.list",
         "aiplatform.sessions.run",
+        "aiplatform.sessions.update",
         "aiplatform.specialistPools.create",
         "aiplatform.specialistPools.delete",
         "aiplatform.specialistPools.get",
@@ -16462,12 +16468,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -16579,12 +16579,7 @@
         "aiplatform.agentExamples.list",
         "aiplatform.agentExamples.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.getIamPolicy",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -16610,6 +16605,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -16622,6 +16620,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.consents.update",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
@@ -16838,11 +16841,21 @@
         "aiplatform.locations.evaluateInstances",
         "aiplatform.locations.get",
         "aiplatform.locations.list",
+        "aiplatform.memories.create",
+        "aiplatform.memories.delete",
+        "aiplatform.memories.generate",
+        "aiplatform.memories.get",
+        "aiplatform.memories.list",
+        "aiplatform.memories.retrieve",
+        "aiplatform.memories.update",
         "aiplatform.memoryBanks.create",
         "aiplatform.memoryBanks.delete",
         "aiplatform.memoryBanks.get",
         "aiplatform.memoryBanks.list",
         "aiplatform.memoryBanks.update",
+        "aiplatform.memoryRevisions.get",
+        "aiplatform.memoryRevisions.list",
+        "aiplatform.memoryRevisions.rollback",
         "aiplatform.metadataSchemas.create",
         "aiplatform.metadataSchemas.delete",
         "aiplatform.metadataSchemas.get",
@@ -16983,7 +16996,14 @@
         "aiplatform.semanticGovernancePolicies.update",
         "aiplatform.semanticGovernancePolicyEngine.get",
         "aiplatform.semanticGovernancePolicyEngine.update",
+        "aiplatform.sessionEvents.append",
+        "aiplatform.sessionEvents.list",
+        "aiplatform.sessions.create",
+        "aiplatform.sessions.delete",
+        "aiplatform.sessions.get",
+        "aiplatform.sessions.list",
         "aiplatform.sessions.run",
+        "aiplatform.sessions.update",
         "aiplatform.specialistPools.create",
         "aiplatform.specialistPools.delete",
         "aiplatform.specialistPools.get",
@@ -16994,12 +17014,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -17118,6 +17132,13 @@
         "aiplatform.datasets.update",
         "aiplatform.endpoints.predict",
         "aiplatform.locations.evaluateInstances",
+        "aiplatform.memories.create",
+        "aiplatform.memories.delete",
+        "aiplatform.memories.generate",
+        "aiplatform.memories.get",
+        "aiplatform.memories.list",
+        "aiplatform.memories.retrieve",
+        "aiplatform.memories.update",
         "aiplatform.memoryBanks.create",
         "aiplatform.memoryBanks.delete",
         "aiplatform.memoryBanks.get",
@@ -17136,7 +17157,14 @@
         "aiplatform.sandboxEnvironments.delete",
         "aiplatform.sandboxEnvironments.execute",
         "aiplatform.sandboxEnvironments.get",
-        "aiplatform.sandboxEnvironments.list"
+        "aiplatform.sandboxEnvironments.list",
+        "aiplatform.sessionEvents.append",
+        "aiplatform.sessionEvents.list",
+        "aiplatform.sessions.create",
+        "aiplatform.sessions.delete",
+        "aiplatform.sessions.get",
+        "aiplatform.sessions.list",
+        "aiplatform.sessions.update"
       ],
       "etag": "AA=="
     },
@@ -17158,6 +17186,13 @@
         "aiplatform.datasets.update",
         "aiplatform.endpoints.predict",
         "aiplatform.locations.evaluateInstances",
+        "aiplatform.memories.create",
+        "aiplatform.memories.delete",
+        "aiplatform.memories.generate",
+        "aiplatform.memories.get",
+        "aiplatform.memories.list",
+        "aiplatform.memories.retrieve",
+        "aiplatform.memories.update",
         "aiplatform.memoryBanks.create",
         "aiplatform.memoryBanks.delete",
         "aiplatform.memoryBanks.get",
@@ -17176,7 +17211,14 @@
         "aiplatform.sandboxEnvironments.delete",
         "aiplatform.sandboxEnvironments.execute",
         "aiplatform.sandboxEnvironments.get",
-        "aiplatform.sandboxEnvironments.list"
+        "aiplatform.sandboxEnvironments.list",
+        "aiplatform.sessionEvents.append",
+        "aiplatform.sessionEvents.list",
+        "aiplatform.sessions.create",
+        "aiplatform.sessions.delete",
+        "aiplatform.sessions.get",
+        "aiplatform.sessions.list",
+        "aiplatform.sessions.update"
       ],
       "etag": "AA=="
     },
@@ -17314,6 +17356,11 @@
         "aiplatform.featurestores.update",
         "aiplatform.featurestores.writeFeatures",
         "aiplatform.operations.list",
+        "cloudkms.keyHandles.create",
+        "cloudkms.keyHandles.get",
+        "cloudkms.keyHandles.list",
+        "cloudkms.operations.get",
+        "cloudkms.projects.showEffectiveAutokeyConfig",
         "resourcemanager.projects.get",
         "resourcemanager.projects.list"
       ],
@@ -17396,7 +17443,12 @@
         "aiplatform.featurestores.delete",
         "aiplatform.featurestores.get",
         "aiplatform.featurestores.list",
-        "aiplatform.featurestores.update"
+        "aiplatform.featurestores.update",
+        "cloudkms.keyHandles.create",
+        "cloudkms.keyHandles.get",
+        "cloudkms.keyHandles.list",
+        "cloudkms.operations.get",
+        "cloudkms.projects.showEffectiveAutokeyConfig"
       ],
       "etag": "AA=="
     },
@@ -17467,6 +17519,11 @@
         "aiplatform.featurestores.update",
         "aiplatform.featurestores.writeFeatures",
         "aiplatform.operations.list",
+        "cloudkms.keyHandles.create",
+        "cloudkms.keyHandles.get",
+        "cloudkms.keyHandles.list",
+        "cloudkms.operations.get",
+        "cloudkms.projects.showEffectiveAutokeyConfig",
         "resourcemanager.projects.get",
         "resourcemanager.projects.list"
       ],
@@ -17609,6 +17666,11 @@
         "aiplatform.notebookRuntimes.update",
         "aiplatform.notebookRuntimes.upgrade",
         "aiplatform.operations.list",
+        "cloudkms.keyHandles.create",
+        "cloudkms.keyHandles.get",
+        "cloudkms.keyHandles.list",
+        "cloudkms.operations.get",
+        "cloudkms.projects.showEffectiveAutokeyConfig",
         "compute.reservations.get",
         "compute.reservations.list"
       ],
@@ -17908,11 +17970,7 @@
         "aiplatform.agentExamples.list",
         "aiplatform.agentExamples.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -17938,6 +17996,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -17949,6 +18010,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
         "aiplatform.contexts.addContextChildren",
@@ -18164,11 +18230,21 @@
         "aiplatform.locations.evaluateInstances",
         "aiplatform.locations.get",
         "aiplatform.locations.list",
+        "aiplatform.memories.create",
+        "aiplatform.memories.delete",
+        "aiplatform.memories.generate",
+        "aiplatform.memories.get",
+        "aiplatform.memories.list",
+        "aiplatform.memories.retrieve",
+        "aiplatform.memories.update",
         "aiplatform.memoryBanks.create",
         "aiplatform.memoryBanks.delete",
         "aiplatform.memoryBanks.get",
         "aiplatform.memoryBanks.list",
         "aiplatform.memoryBanks.update",
+        "aiplatform.memoryRevisions.get",
+        "aiplatform.memoryRevisions.list",
+        "aiplatform.memoryRevisions.rollback",
         "aiplatform.metadataSchemas.create",
         "aiplatform.metadataSchemas.delete",
         "aiplatform.metadataSchemas.get",
@@ -18297,7 +18373,14 @@
         "aiplatform.semanticGovernancePolicies.update",
         "aiplatform.semanticGovernancePolicyEngine.get",
         "aiplatform.semanticGovernancePolicyEngine.update",
+        "aiplatform.sessionEvents.append",
+        "aiplatform.sessionEvents.list",
+        "aiplatform.sessions.create",
+        "aiplatform.sessions.delete",
+        "aiplatform.sessions.get",
+        "aiplatform.sessions.list",
         "aiplatform.sessions.run",
+        "aiplatform.sessions.update",
         "aiplatform.specialistPools.create",
         "aiplatform.specialistPools.delete",
         "aiplatform.specialistPools.get",
@@ -18308,12 +18391,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -18749,11 +18826,7 @@
         "aiplatform.agentExamples.list",
         "aiplatform.agentExamples.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -18779,6 +18852,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -18790,6 +18866,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
         "aiplatform.contexts.addContextChildren",
@@ -19005,11 +19086,21 @@
         "aiplatform.locations.evaluateInstances",
         "aiplatform.locations.get",
         "aiplatform.locations.list",
+        "aiplatform.memories.create",
+        "aiplatform.memories.delete",
+        "aiplatform.memories.generate",
+        "aiplatform.memories.get",
+        "aiplatform.memories.list",
+        "aiplatform.memories.retrieve",
+        "aiplatform.memories.update",
         "aiplatform.memoryBanks.create",
         "aiplatform.memoryBanks.delete",
         "aiplatform.memoryBanks.get",
         "aiplatform.memoryBanks.list",
         "aiplatform.memoryBanks.update",
+        "aiplatform.memoryRevisions.get",
+        "aiplatform.memoryRevisions.list",
+        "aiplatform.memoryRevisions.rollback",
         "aiplatform.metadataSchemas.create",
         "aiplatform.metadataSchemas.delete",
         "aiplatform.metadataSchemas.get",
@@ -19138,7 +19229,14 @@
         "aiplatform.semanticGovernancePolicies.update",
         "aiplatform.semanticGovernancePolicyEngine.get",
         "aiplatform.semanticGovernancePolicyEngine.update",
+        "aiplatform.sessionEvents.append",
+        "aiplatform.sessionEvents.list",
+        "aiplatform.sessions.create",
+        "aiplatform.sessions.delete",
+        "aiplatform.sessions.get",
+        "aiplatform.sessions.list",
         "aiplatform.sessions.run",
+        "aiplatform.sessions.update",
         "aiplatform.specialistPools.create",
         "aiplatform.specialistPools.delete",
         "aiplatform.specialistPools.get",
@@ -19149,12 +19247,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -19203,6 +19295,11 @@
         "aiplatform.voices.delete",
         "aiplatform.voices.get",
         "aiplatform.voices.list",
+        "cloudkms.keyHandles.create",
+        "cloudkms.keyHandles.get",
+        "cloudkms.keyHandles.list",
+        "cloudkms.operations.get",
+        "cloudkms.projects.showEffectiveAutokeyConfig",
         "resourcemanager.projects.get",
         "resourcemanager.projects.list"
       ],
@@ -19218,8 +19315,6 @@
         "aiplatform.agentAnomalyDetectionScopes.list",
         "aiplatform.agentExamples.get",
         "aiplatform.agentExamples.list",
-        "aiplatform.agents.get",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
@@ -19234,11 +19329,16 @@
         "aiplatform.apps.list",
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.get",
         "aiplatform.batchPredictionJobs.list",
         "aiplatform.cacheConfigs.get",
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.contexts.get",
         "aiplatform.contexts.list",
@@ -19331,8 +19431,12 @@
         "aiplatform.locations.evaluateInstances",
         "aiplatform.locations.get",
         "aiplatform.locations.list",
+        "aiplatform.memories.get",
+        "aiplatform.memories.list",
         "aiplatform.memoryBanks.get",
         "aiplatform.memoryBanks.list",
+        "aiplatform.memoryRevisions.get",
+        "aiplatform.memoryRevisions.list",
         "aiplatform.metadataSchemas.get",
         "aiplatform.metadataSchemas.list",
         "aiplatform.metadataStores.get",
@@ -19397,13 +19501,14 @@
         "aiplatform.semanticGovernancePolicies.get",
         "aiplatform.semanticGovernancePolicies.list",
         "aiplatform.semanticGovernancePolicyEngine.get",
+        "aiplatform.sessionEvents.list",
+        "aiplatform.sessions.get",
+        "aiplatform.sessions.list",
         "aiplatform.specialistPools.get",
         "aiplatform.specialistPools.list",
         "aiplatform.specialistPools.update",
         "aiplatform.studies.get",
         "aiplatform.studies.list",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
         "aiplatform.tensorboardExperiments.get",
         "aiplatform.tensorboardExperiments.list",
         "aiplatform.tensorboardRuns.get",
@@ -23532,8 +23637,6 @@
         "appengine.memcache.addKey",
         "appengine.memcache.flush",
         "appengine.memcache.get",
-        "appengine.memcache.getKey",
-        "appengine.memcache.list",
         "appengine.memcache.update",
         "appengine.operations.get",
         "appengine.operations.list",
@@ -23546,7 +23649,6 @@
         "appengine.versions.delete",
         "appengine.versions.exportAppImage",
         "appengine.versions.get",
-        "appengine.versions.getFileContents",
         "appengine.versions.list",
         "appengine.versions.update",
         "resourcemanager.projects.get",
@@ -23657,7 +23759,6 @@
         "appengine.services.get",
         "appengine.services.list",
         "appengine.versions.get",
-        "appengine.versions.getFileContents",
         "appengine.versions.list",
         "artifactregistry.projectsettings.get",
         "resourcemanager.projects.get",
@@ -23741,8 +23842,6 @@
         "appengine.memcache.addKey",
         "appengine.memcache.flush",
         "appengine.memcache.get",
-        "appengine.memcache.getKey",
-        "appengine.memcache.list",
         "appengine.memcache.update",
         "appengine.operations.get",
         "appengine.operations.list",
@@ -23911,8 +24010,6 @@
         "appengine.instances.get",
         "appengine.instances.list",
         "appengine.memcache.get",
-        "appengine.memcache.getKey",
-        "appengine.memcache.list",
         "appengine.operations.get",
         "appengine.operations.list",
         "appengine.runtimes.actAsAdmin",
@@ -24400,10 +24497,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -24674,10 +24767,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -25210,6 +25299,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -27126,10 +27217,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -27400,10 +27487,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -32449,11 +32532,15 @@
         "cloudkms.keyHandles.list",
         "cloudkms.operations.get",
         "cloudkms.projects.showEffectiveAutokeyConfig",
+        "compute.networks.get",
+        "compute.networks.list",
         "compute.projects.get",
         "compute.regions.get",
         "compute.regions.list",
         "compute.reservations.get",
         "compute.reservations.list",
+        "compute.subnetworks.get",
+        "compute.subnetworks.list",
         "compute.zones.get",
         "compute.zones.list",
         "dataform.commentThreads.create",
@@ -32673,6 +32760,8 @@
         "geminidataanalytics.locations.chat",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "geminidataanalytics.operations.cancel",
         "geminidataanalytics.operations.delete",
@@ -32723,9 +32812,13 @@
         "cloudkms.keyHandles.list",
         "cloudkms.operations.get",
         "cloudkms.projects.showEffectiveAutokeyConfig",
+        "compute.networks.get",
+        "compute.networks.list",
         "compute.projects.get",
         "compute.regions.get",
         "compute.regions.list",
+        "compute.subnetworks.get",
+        "compute.subnetworks.list",
         "compute.zones.get",
         "compute.zones.list",
         "dataform.commentThreads.get",
@@ -32792,6 +32885,7 @@
         "developerconnect.connections.list",
         "developerconnect.connections.listEffectiveTags",
         "developerconnect.connections.listTagBindings",
+        "developerconnect.connections.use",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
         "developerconnect.gitRepositoryLinks.addPullRequestReviewComment",
         "developerconnect.gitRepositoryLinks.diffCommit",
@@ -32807,6 +32901,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.locations.get",
         "developerconnect.locations.list",
         "developerconnect.operations.get",
@@ -32820,10 +32915,13 @@
         "geminidataanalytics.dataAgents.get",
         "geminidataanalytics.dataAgents.list",
         "geminidataanalytics.locations.chat",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "resourcemanager.projects.get",
         "resourcemanager.projects.list",
-        "serviceusage.services.get"
+        "serviceusage.services.get",
+        "serviceusage.services.list"
       ],
       "etag": "AA=="
     },
@@ -36091,6 +36189,18 @@
         "contactcenterinsights.qaScorecards.get",
         "contactcenterinsights.qaScorecards.list",
         "contactcenterinsights.qaScorecards.update",
+        "developerconnect.connections.get",
+        "developerconnect.connections.httpProxyRead",
+        "developerconnect.connections.httpProxyWrite",
+        "developerconnect.connections.use",
+        "developerconnect.gitRepositoryLinks.fetchGitRefs",
+        "developerconnect.gitRepositoryLinks.fetchPullRequestList",
+        "developerconnect.gitRepositoryLinks.get",
+        "developerconnect.gitRepositoryLinks.gitProxyRead",
+        "developerconnect.gitRepositoryLinks.gitProxyWrite",
+        "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
+        "developerconnect.operations.get",
         "dialogflow.sessions.detectIntent",
         "dialogflow.sessions.streamingDetectIntent",
         "discoveryengine.collections.get",
@@ -40195,10 +40305,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -40469,10 +40575,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -40786,10 +40888,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -41060,10 +41158,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -41383,10 +41477,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -41657,10 +41747,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -41997,10 +42083,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -42271,10 +42353,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -42829,6 +42907,9 @@
         "developerconnect.gitRepositoryLinks.fetchReadToken",
         "developerconnect.gitRepositoryLinks.fetchReadWriteToken",
         "developerconnect.gitRepositoryLinks.get",
+        "developerconnect.gitRepositoryLinks.list",
+        "developerconnect.gitRepositoryLinks.use",
+        "developerconnect.operations.get",
         "iam.serviceAccounts.get",
         "iam.serviceAccounts.getAccessToken",
         "iam.serviceAccounts.getOpenIdToken",
@@ -46054,10 +46135,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -46328,10 +46405,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -46939,6 +47012,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -48688,10 +48763,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -48962,10 +49033,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -69211,6 +69278,7 @@
         "datastore.operations.list",
         "discoveryengine.collections.get",
         "discoveryengine.dataConnectors.acquireAccessToken",
+        "discoveryengine.dataConnectors.executeAction",
         "discoveryengine.dataConnectors.get",
         "logging.logEntries.create",
         "logging.logEntries.list",
@@ -78030,6 +78098,8 @@
         "compute.projects.get",
         "compute.regions.get",
         "compute.regions.list",
+        "compute.subnetworks.get",
+        "compute.subnetworks.list",
         "compute.zones.get",
         "compute.zones.list",
         "dataproc.agents.create",
@@ -78123,7 +78193,9 @@
         "dataprocrm.workloads.get",
         "dataprocrm.workloads.list",
         "resourcemanager.projects.get",
-        "resourcemanager.projects.list"
+        "resourcemanager.projects.list",
+        "serviceusage.services.get",
+        "serviceusage.services.list"
       ],
       "etag": "AA=="
     },
@@ -78145,6 +78217,8 @@
         "compute.projects.get",
         "compute.regions.get",
         "compute.regions.list",
+        "compute.subnetworks.get",
+        "compute.subnetworks.list",
         "compute.zones.get",
         "compute.zones.list",
         "dataproc.agents.create",
@@ -78233,7 +78307,9 @@
         "dataprocrm.workloads.get",
         "dataprocrm.workloads.list",
         "resourcemanager.projects.get",
-        "resourcemanager.projects.list"
+        "resourcemanager.projects.list",
+        "serviceusage.services.get",
+        "serviceusage.services.list"
       ],
       "etag": "AA=="
     },
@@ -78318,9 +78394,13 @@
         "cloudkms.keyHandles.list",
         "cloudkms.operations.get",
         "cloudkms.projects.showEffectiveAutokeyConfig",
+        "compute.networks.get",
+        "compute.networks.list",
         "compute.projects.get",
         "compute.regions.get",
         "compute.regions.list",
+        "compute.subnetworks.get",
+        "compute.subnetworks.list",
         "compute.zones.get",
         "compute.zones.list",
         "dataproc.batches.analyze",
@@ -78365,7 +78445,9 @@
         "dataprocrm.workloads.get",
         "dataprocrm.workloads.list",
         "resourcemanager.projects.get",
-        "resourcemanager.projects.list"
+        "resourcemanager.projects.list",
+        "serviceusage.services.get",
+        "serviceusage.services.list"
       ],
       "etag": "AA=="
     },
@@ -80555,6 +80637,7 @@
         "developerconnect.connections.processGitHubAppCreationCallback",
         "developerconnect.connections.processGitHubOAuthCallback",
         "developerconnect.connections.update",
+        "developerconnect.connections.use",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
         "developerconnect.gitRepositoryLinks.addPullRequestReviewComment",
         "developerconnect.gitRepositoryLinks.create",
@@ -80572,6 +80655,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.locations.get",
         "developerconnect.locations.list",
         "developerconnect.operations.cancel",
@@ -80731,6 +80815,7 @@
         "developerconnect.connections.processGitHubAppCreationCallback",
         "developerconnect.connections.processGitHubOAuthCallback",
         "developerconnect.connections.update",
+        "developerconnect.connections.use",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
         "developerconnect.gitRepositoryLinks.addPullRequestReviewComment",
         "developerconnect.gitRepositoryLinks.create",
@@ -80748,6 +80833,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.locations.get",
         "developerconnect.locations.list",
         "developerconnect.operations.cancel",
@@ -81419,6 +81505,7 @@
         "developerconnect.connections.processGitHubAppCreationCallback",
         "developerconnect.connections.processGitHubOAuthCallback",
         "developerconnect.connections.update",
+        "developerconnect.connections.use",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
         "developerconnect.gitRepositoryLinks.addPullRequestReviewComment",
         "developerconnect.gitRepositoryLinks.create",
@@ -81436,6 +81523,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.locations.get",
         "developerconnect.locations.list",
         "developerconnect.operations.cancel",
@@ -81625,7 +81713,9 @@
         "developerconnect.connections.get",
         "developerconnect.connections.httpProxyRead",
         "developerconnect.connections.httpProxyWrite",
+        "developerconnect.connections.use",
         "developerconnect.gitRepositoryLinks.get",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.operations.get"
       ],
       "etag": "AA=="
@@ -81655,6 +81745,7 @@
         "developerconnect.connections.list",
         "developerconnect.connections.listEffectiveTags",
         "developerconnect.connections.listTagBindings",
+        "developerconnect.connections.use",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
         "developerconnect.gitRepositoryLinks.addPullRequestReviewComment",
         "developerconnect.gitRepositoryLinks.diffCommit",
@@ -81668,6 +81759,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.locations.get",
         "developerconnect.locations.list",
         "developerconnect.operations.get",
@@ -195342,10 +195434,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -195616,10 +195704,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -197327,7 +197411,9 @@
         "config.deployments.get",
         "config.deployments.getState",
         "config.deployments.update",
+        "config.operations.cancel",
         "config.operations.get",
+        "config.operations.list",
         "config.revisions.get",
         "designcenter.applicationTemplateRevisions.get",
         "designcenter.applicationTemplates.get",
@@ -199891,10 +199977,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -200165,10 +200247,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -200837,10 +200915,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -201111,10 +201185,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -201474,10 +201544,6 @@
         "cloudasset.assets.exportFirestoreDatabases",
         "cloudasset.assets.exportGKEHubFeatures",
         "cloudasset.assets.exportGKEHubMemberships",
-        "cloudasset.assets.exportGameservicesGameServerClusters",
-        "cloudasset.assets.exportGameservicesGameServerConfigs",
-        "cloudasset.assets.exportGameservicesGameServerDeployments",
-        "cloudasset.assets.exportGameservicesRealms",
         "cloudasset.assets.exportGkeBackupBackupPlans",
         "cloudasset.assets.exportGkeBackupBackups",
         "cloudasset.assets.exportGkeBackupRestorePlans",
@@ -201748,10 +201814,6 @@
         "cloudasset.assets.listFirestoreDatabases",
         "cloudasset.assets.listGKEHubFeatures",
         "cloudasset.assets.listGKEHubMemberships",
-        "cloudasset.assets.listGameservicesGameServerClusters",
-        "cloudasset.assets.listGameservicesGameServerConfigs",
-        "cloudasset.assets.listGameservicesGameServerDeployments",
-        "cloudasset.assets.listGameservicesRealms",
         "cloudasset.assets.listGkeBackupBackupPlans",
         "cloudasset.assets.listGkeBackupBackups",
         "cloudasset.assets.listGkeBackupRestorePlans",
@@ -203153,6 +203215,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -203175,6 +203239,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -206692,7 +206758,7 @@
       "name": "roles/universalledger.admin",
       "title": "Universal Ledger Admin",
       "description": "Grants access to endpoints and networks, including the ability to submit transactions. Currently, this role has the same permissions as the Universal Ledger Editor role.",
-      "stage": "BETA",
+      "stage": "GA",
       "included_permissions": [
         "universalledger.endpoints.get",
         "universalledger.endpoints.list",
@@ -206707,7 +206773,7 @@
       "name": "roles/universalledger.editor",
       "title": "Universal Ledger Editor",
       "description": "Grants access to endpoints and networks, including the ability to submit transactions.",
-      "stage": "BETA",
+      "stage": "GA",
       "included_permissions": [
         "universalledger.endpoints.get",
         "universalledger.endpoints.list",
@@ -206722,7 +206788,7 @@
       "name": "roles/universalledger.endpointViewer",
       "title": "Universal Ledger Endpoint Viewer",
       "description": "Grants the ability to read the endpoints for a given project.",
-      "stage": "BETA",
+      "stage": "GA",
       "included_permissions": [
         "universalledger.endpoints.get",
         "universalledger.endpoints.list",
@@ -206735,7 +206801,7 @@
       "name": "roles/universalledger.networkUser",
       "title": "Universal Ledger Network User",
       "description": "Grants full access to the GCUL Network, including the ability to send transactions.",
-      "stage": "BETA",
+      "stage": "GA",
       "included_permissions": [
         "universalledger.endpoints.get",
         "universalledger.endpoints.list",
@@ -206750,7 +206816,7 @@
       "name": "roles/universalledger.networkViewer",
       "title": "Universal Ledger Network Viewer",
       "description": "Grants the ability to retrieve a specific endpoint and query the network with it.",
-      "stage": "BETA",
+      "stage": "GA",
       "included_permissions": [
         "universalledger.endpoints.get",
         "universalledger.endpoints.list",
@@ -206764,7 +206830,7 @@
       "name": "roles/universalledger.viewer",
       "title": "Universal Ledger Viewer",
       "description": "Grants the ability to view endpoints, and query the network via an endpoint.",
-      "stage": "BETA",
+      "stage": "GA",
       "included_permissions": [
         "universalledger.endpoints.get",
         "universalledger.endpoints.list",
@@ -207101,9 +207167,6 @@
         "aiplatform.agentAnomalyDetectionScopes.list",
         "aiplatform.agentExamples.get",
         "aiplatform.agentExamples.list",
-        "aiplatform.agents.get",
-        "aiplatform.agents.getIamPolicy",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
@@ -207118,11 +207181,16 @@
         "aiplatform.apps.list",
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.get",
         "aiplatform.batchPredictionJobs.list",
         "aiplatform.cacheConfigs.get",
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.contexts.get",
         "aiplatform.contexts.list",
@@ -207298,8 +207366,6 @@
         "aiplatform.specialistPools.list",
         "aiplatform.studies.get",
         "aiplatform.studies.list",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
         "aiplatform.tensorboardExperiments.get",
         "aiplatform.tensorboardExperiments.list",
         "aiplatform.tensorboardRuns.get",
@@ -207606,8 +207672,6 @@
         "appengine.instances.get",
         "appengine.instances.list",
         "appengine.memcache.get",
-        "appengine.memcache.getKey",
-        "appengine.memcache.list",
         "appengine.operations.get",
         "appengine.operations.list",
         "appengine.runtimes.actAsAdmin",
@@ -211066,6 +211130,8 @@
         "geminidataanalytics.locations.chat",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "geminidataanalytics.operations.get",
         "geminidataanalytics.operations.list",
@@ -211375,9 +211441,6 @@
         "integrations.suspensions.list",
         "integrations.templates.get",
         "integrations.templates.list",
-        "integrations.templates.share",
-        "integrations.templates.unshare",
-        "integrations.templates.use",
         "integrations.testCases.get",
         "integrations.testCases.list",
         "issuerswitch.accountManagerTransactions.list",
@@ -211997,9 +212060,6 @@
         "notebooks.locations.list",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
         "notebooks.schedules.get",
         "notebooks.schedules.getIamPolicy",
         "notebooks.schedules.list",
@@ -212937,6 +212997,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -214748,11 +214810,7 @@
         "aiplatform.agentExamples.list",
         "aiplatform.agentExamples.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -214778,6 +214836,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -214790,6 +214851,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.consents.update",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
@@ -215187,12 +215253,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -217006,8 +217066,6 @@
         "notebooks.instances.getIamPolicy",
         "notebooks.instances.list",
         "notebooks.locations.list",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
         "observability.buckets.list",
         "observability.locations.list",
         "oracledatabase.autonomousDatabases.list",
@@ -217110,7 +217168,6 @@
         "storage.buckets.getObjectInsights",
         "storage.buckets.list",
         "storage.objects.getIamPolicy",
-        "storage.objects.list",
         "storageinsights.datasetConfigs.list",
         "storageinsights.locations.list",
         "storagetransfer.agentpools.list",
@@ -218323,12 +218380,7 @@
         "aiplatform.agentExamples.list",
         "aiplatform.agentExamples.update",
         "aiplatform.agents.create",
-        "aiplatform.agents.delete",
-        "aiplatform.agents.get",
-        "aiplatform.agents.getIamPolicy",
-        "aiplatform.agents.list",
         "aiplatform.agents.search",
-        "aiplatform.agents.update",
         "aiplatform.analyzedInvocations.get",
         "aiplatform.analyzedInvocations.list",
         "aiplatform.analyzedSessions.aggregate",
@@ -218354,6 +218406,9 @@
         "aiplatform.artifacts.get",
         "aiplatform.artifacts.list",
         "aiplatform.artifacts.update",
+        "aiplatform.backtests.create",
+        "aiplatform.backtests.get",
+        "aiplatform.backtests.list",
         "aiplatform.batchPredictionJobs.cancel",
         "aiplatform.batchPredictionJobs.create",
         "aiplatform.batchPredictionJobs.delete",
@@ -218366,6 +218421,11 @@
         "aiplatform.cachedContents.get",
         "aiplatform.cachedContents.list",
         "aiplatform.cachedContents.update",
+        "aiplatform.claudeFiles.create",
+        "aiplatform.claudeFiles.delete",
+        "aiplatform.claudeFiles.download",
+        "aiplatform.claudeFiles.get",
+        "aiplatform.claudeFiles.list",
         "aiplatform.consents.get",
         "aiplatform.consents.update",
         "aiplatform.contexts.addContextArtifactsAndExecutions",
@@ -218755,12 +218815,6 @@
         "aiplatform.studies.get",
         "aiplatform.studies.list",
         "aiplatform.studies.update",
-        "aiplatform.tasks.cancel",
-        "aiplatform.tasks.create",
-        "aiplatform.tasks.delete",
-        "aiplatform.tasks.get",
-        "aiplatform.tasks.list",
-        "aiplatform.tasks.update",
         "aiplatform.tensorboardExperiments.create",
         "aiplatform.tensorboardExperiments.delete",
         "aiplatform.tensorboardExperiments.get",
@@ -219406,8 +219460,6 @@
         "appengine.memcache.addKey",
         "appengine.memcache.flush",
         "appengine.memcache.get",
-        "appengine.memcache.getKey",
-        "appengine.memcache.list",
         "appengine.memcache.update",
         "appengine.operations.get",
         "appengine.operations.list",
@@ -224849,6 +224901,7 @@
         "developerconnect.connections.processGitHubAppCreationCallback",
         "developerconnect.connections.processGitHubOAuthCallback",
         "developerconnect.connections.update",
+        "developerconnect.connections.use",
         "developerconnect.deploymentEvents.get",
         "developerconnect.deploymentEvents.list",
         "developerconnect.gitRepositoryLinks.addPullRequestComment",
@@ -224866,6 +224919,7 @@
         "developerconnect.gitRepositoryLinks.list",
         "developerconnect.gitRepositoryLinks.modifyPullRequest",
         "developerconnect.gitRepositoryLinks.openPullRequest",
+        "developerconnect.gitRepositoryLinks.use",
         "developerconnect.insightsConfigs.create",
         "developerconnect.insightsConfigs.delete",
         "developerconnect.insightsConfigs.get",
@@ -226352,6 +226406,8 @@
         "geminidataanalytics.locations.chat",
         "geminidataanalytics.locations.get",
         "geminidataanalytics.locations.list",
+        "geminidataanalytics.locations.queryData",
+        "geminidataanalytics.locations.suggestContext",
         "geminidataanalytics.locations.useDataEngineeringAgent",
         "geminidataanalytics.operations.cancel",
         "geminidataanalytics.operations.delete",
@@ -228218,18 +228274,6 @@
         "notebooks.operations.delete",
         "notebooks.operations.get",
         "notebooks.operations.list",
-        "notebooks.runtimes.create",
-        "notebooks.runtimes.delete",
-        "notebooks.runtimes.diagnose",
-        "notebooks.runtimes.get",
-        "notebooks.runtimes.getIamPolicy",
-        "notebooks.runtimes.list",
-        "notebooks.runtimes.reset",
-        "notebooks.runtimes.start",
-        "notebooks.runtimes.stop",
-        "notebooks.runtimes.switch",
-        "notebooks.runtimes.update",
-        "notebooks.runtimes.upgrade",
         "notebooks.schedules.create",
         "notebooks.schedules.delete",
         "notebooks.schedules.get",
@@ -229922,6 +229966,8 @@
         "servicehealth.artifacts.list",
         "servicehealth.events.get",
         "servicehealth.events.list",
+        "servicehealth.impacts.get",
+        "servicehealth.impacts.list",
         "servicehealth.locations.get",
         "servicehealth.locations.list",
         "servicehealth.organizationEvents.get",
@@ -239278,49 +239324,9 @@
       "action": "delete",
       "granted_by_roles": [
         {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.admin",
-          "title": "Agent Platform Administrator",
-          "stage": "GA"
-        },
-        {
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
           "stage": "BETA"
-        },
-        {
-          "name": "roles/aiplatform.customCodeServiceAgent",
-          "title": "Vertex AI Custom Code Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.serviceAgent",
-          "title": "Vertex AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.user",
-          "title": "Agent Platform User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/visualinspection.serviceAgent",
-          "title": "Visual Inspection AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
         }
       ]
     },
@@ -239330,16 +239336,6 @@
       "resource": "agents",
       "action": "get",
       "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.admin",
-          "title": "Agent Platform Administrator",
-          "stage": "GA"
-        },
         {
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
@@ -239356,31 +239352,6 @@
           "stage": "BETA"
         },
         {
-          "name": "roles/aiplatform.customCodeServiceAgent",
-          "title": "Vertex AI Custom Code Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.serviceAgent",
-          "title": "Vertex AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.user",
-          "title": "Agent Platform User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.viewer",
-          "title": "Agent Platform Viewer",
-          "stage": "GA"
-        },
-        {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
           "stage": "GA"
@@ -239391,23 +239362,8 @@
           "stage": "GA"
         },
         {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/visualinspection.serviceAgent",
-          "title": "Visual Inspection AI Service Agent",
-          "stage": "GA"
-        },
-        {
           "name": "roles/wiz.cloudInventoryViewer",
           "title": "Wiz Cloud Inventory Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -239419,19 +239375,9 @@
       "action": "getIamPolicy",
       "granted_by_roles": [
         {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
           "stage": "BETA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
         },
         {
           "name": "roles/iam.securityAdmin",
@@ -239447,16 +239393,6 @@
           "name": "roles/iam.securityReviewer",
           "title": "Security Reviewer",
           "stage": "GA"
-        },
-        {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
         }
       ]
     },
@@ -239466,16 +239402,6 @@
       "resource": "agents",
       "action": "list",
       "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.admin",
-          "title": "Agent Platform Administrator",
-          "stage": "GA"
-        },
         {
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
@@ -239495,31 +239421,6 @@
           "name": "roles/aiplatform.agentsViewer",
           "title": "Agent Platform Agents Viewer Role",
           "stage": "BETA"
-        },
-        {
-          "name": "roles/aiplatform.customCodeServiceAgent",
-          "title": "Vertex AI Custom Code Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.serviceAgent",
-          "title": "Vertex AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.user",
-          "title": "Agent Platform User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.viewer",
-          "title": "Agent Platform Viewer",
-          "stage": "GA"
         },
         {
           "name": "roles/chronicle.serviceAgent",
@@ -239552,23 +239453,8 @@
           "stage": "GA"
         },
         {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/visualinspection.serviceAgent",
-          "title": "Visual Inspection AI Service Agent",
-          "stage": "GA"
-        },
-        {
           "name": "roles/wiz.cloudInventoryViewer",
           "title": "Wiz Cloud Inventory Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -239698,11 +239584,6 @@
       "action": "suspend",
       "granted_by_roles": [
         {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
           "stage": "BETA"
@@ -239715,11 +239596,6 @@
       "resource": "agents",
       "action": "unsuspend",
       "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
         {
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
@@ -239734,53 +239610,13 @@
       "action": "update",
       "granted_by_roles": [
         {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.admin",
-          "title": "Agent Platform Administrator",
-          "stage": "GA"
-        },
-        {
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
           "stage": "BETA"
         },
         {
-          "name": "roles/aiplatform.customCodeServiceAgent",
-          "title": "Vertex AI Custom Code Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.serviceAgent",
-          "title": "Vertex AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.user",
-          "title": "Agent Platform User",
-          "stage": "GA"
-        },
-        {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/visualinspection.serviceAgent",
-          "title": "Visual Inspection AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -242037,6 +241873,36 @@
       "action": "create",
       "granted_by_roles": [
         {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
           "stage": "GA"
@@ -242055,6 +241921,16 @@
           "name": "roles/owner",
           "title": "Owner (Legacy)",
           "stage": "GA"
+        },
+        {
+          "name": "roles/visualinspection.serviceAgent",
+          "title": "Visual Inspection AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
+          "stage": "GA"
         }
       ]
     },
@@ -242064,6 +241940,41 @@
       "resource": "backtests",
       "action": "get",
       "granted_by_roles": [
+        {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
+          "stage": "GA"
+        },
         {
           "name": "roles/dlp.orgdriver",
           "title": "DLP Organization Data Profiles Driver",
@@ -242103,6 +242014,21 @@
           "name": "roles/reader",
           "title": "Reader",
           "stage": "GA"
+        },
+        {
+          "name": "roles/viewer",
+          "title": "Viewer (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/visualinspection.serviceAgent",
+          "title": "Visual Inspection AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
+          "stage": "GA"
         }
       ]
     },
@@ -242112,6 +242038,41 @@
       "resource": "backtests",
       "action": "list",
       "granted_by_roles": [
+        {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
+          "stage": "GA"
+        },
         {
           "name": "roles/dlp.orgdriver",
           "title": "DLP Organization Data Profiles Driver",
@@ -242165,6 +242126,21 @@
         {
           "name": "roles/reader",
           "title": "Reader",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/viewer",
+          "title": "Viewer (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/visualinspection.serviceAgent",
+          "title": "Visual Inspection AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -243262,6 +243238,36 @@
       "action": "create",
       "granted_by_roles": [
         {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
           "stage": "GA"
@@ -243279,6 +243285,16 @@
         {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/visualinspection.serviceAgent",
+          "title": "Visual Inspection AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -243290,6 +243306,36 @@
       "action": "delete",
       "granted_by_roles": [
         {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
           "stage": "GA"
@@ -243307,6 +243353,16 @@
         {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/visualinspection.serviceAgent",
+          "title": "Visual Inspection AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -243318,6 +243374,41 @@
       "action": "download",
       "granted_by_roles": [
         {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
+          "stage": "GA"
+        },
+        {
           "name": "roles/dlp.orgdriver",
           "title": "DLP Organization Data Profiles Driver",
           "stage": "GA"
@@ -243355,6 +243446,21 @@
         {
           "name": "roles/reader",
           "title": "Reader",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/viewer",
+          "title": "Viewer (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/visualinspection.serviceAgent",
+          "title": "Visual Inspection AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -243366,6 +243472,41 @@
       "action": "get",
       "granted_by_roles": [
         {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
+          "stage": "GA"
+        },
+        {
           "name": "roles/dlp.orgdriver",
           "title": "DLP Organization Data Profiles Driver",
           "stage": "GA"
@@ -243404,6 +243545,21 @@
           "name": "roles/reader",
           "title": "Reader",
           "stage": "GA"
+        },
+        {
+          "name": "roles/viewer",
+          "title": "Viewer (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/visualinspection.serviceAgent",
+          "title": "Visual Inspection AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
+          "stage": "GA"
         }
       ]
     },
@@ -243413,6 +243569,41 @@
       "resource": "claudeFiles",
       "action": "list",
       "granted_by_roles": [
+        {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
+          "stage": "GA"
+        },
         {
           "name": "roles/dlp.orgdriver",
           "title": "DLP Organization Data Profiles Driver",
@@ -243466,6 +243657,21 @@
         {
           "name": "roles/reader",
           "title": "Reader",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/viewer",
+          "title": "Viewer (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/visualinspection.serviceAgent",
+          "title": "Visual Inspection AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -263823,6 +264029,26 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.memoryEditor",
           "title": "Agent Platform Memory Bank Editor Role",
           "stage": "GA"
@@ -263835,6 +264061,16 @@
         {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -263886,6 +264122,26 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.memoryEditor",
           "title": "Agent Platform Memory Bank Editor Role",
           "stage": "GA"
@@ -263898,6 +264154,16 @@
         {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -263949,6 +264215,26 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.memoryEditor",
           "title": "Agent Platform Memory Bank Editor Role",
           "stage": "GA"
@@ -263961,6 +264247,16 @@
         {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -264012,6 +264308,26 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.memoryUser",
           "title": "Agent Platform Memory Bank User Role",
           "stage": "GA"
@@ -264024,6 +264340,21 @@
         {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
           "stage": "GA"
         },
         {
@@ -264100,6 +264431,26 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.memoryUser",
           "title": "Agent Platform Memory Bank User Role",
           "stage": "GA"
@@ -264112,6 +264463,21 @@
         {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
           "stage": "GA"
         },
         {
@@ -264203,6 +264569,26 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.memoryUser",
           "title": "Agent Platform Memory Bank User Role",
           "stage": "GA"
@@ -264215,6 +264601,16 @@
         {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -264281,6 +264677,26 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.memoryEditor",
           "title": "Agent Platform Memory Bank Editor Role",
           "stage": "GA"
@@ -264293,6 +264709,16 @@
         {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -264809,6 +265235,16 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
           "name": "roles/aiplatform.memoryUser",
           "title": "Agent Platform Memory Bank User Role",
           "stage": "GA"
@@ -264816,6 +265252,21 @@
         {
           "name": "roles/aiplatform.memoryViewer",
           "title": "Agent Platform Memory Bank Viewer Role",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
           "stage": "GA"
         },
         {
@@ -264892,6 +265343,16 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
           "name": "roles/aiplatform.memoryUser",
           "title": "Agent Platform Memory Bank User Role",
           "stage": "GA"
@@ -264899,6 +265360,21 @@
         {
           "name": "roles/aiplatform.memoryViewer",
           "title": "Agent Platform Memory Bank Viewer Role",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
           "stage": "GA"
         },
         {
@@ -264990,6 +265466,16 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
           "name": "roles/aiplatform.memoryEditor",
           "title": "Agent Platform Memory Bank Editor Role",
           "stage": "GA"
@@ -264997,6 +265483,16 @@
         {
           "name": "roles/aiplatform.memoryUser",
           "title": "Agent Platform Memory Bank User Role",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -278239,8 +278735,33 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
           "stage": "GA"
         },
         {
@@ -278251,6 +278772,11 @@
         {
           "name": "roles/aiplatform.sessionUser",
           "title": "Agent Platform Sessions User Role",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -278307,8 +278833,33 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
           "stage": "GA"
         },
         {
@@ -278319,6 +278870,16 @@
         {
           "name": "roles/aiplatform.sessionViewer",
           "title": "Agent Platform Sessions Viewer Role",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
           "stage": "GA"
         },
         {
@@ -278415,8 +278976,33 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
           "stage": "GA"
         },
         {
@@ -278427,6 +279013,11 @@
         {
           "name": "roles/aiplatform.sessionUser",
           "title": "Agent Platform Sessions User Role",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -278483,8 +279074,33 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
           "stage": "GA"
         },
         {
@@ -278495,6 +279111,11 @@
         {
           "name": "roles/aiplatform.sessionUser",
           "title": "Agent Platform Sessions User Role",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -278551,8 +279172,33 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
           "stage": "GA"
         },
         {
@@ -278563,6 +279209,16 @@
         {
           "name": "roles/aiplatform.sessionViewer",
           "title": "Agent Platform Sessions Viewer Role",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
           "stage": "GA"
         },
         {
@@ -278644,8 +279300,33 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
           "stage": "GA"
         },
         {
@@ -278656,6 +279337,16 @@
         {
           "name": "roles/aiplatform.sessionViewer",
           "title": "Agent Platform Sessions Viewer Role",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.viewer",
+          "title": "Agent Platform Viewer",
           "stage": "GA"
         },
         {
@@ -278825,8 +279516,33 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.customCodeServiceAgent",
+          "title": "Vertex AI Custom Code Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.editor",
+          "title": "Aiplatform Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.expressAdmin",
+          "title": "Agent Platform Express Admin",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.expressUser",
+          "title": "Agent Platform Express User",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/aiplatform.reasoningEngineServiceAgent",
           "title": "Vertex AI Reasoning Engine Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.serviceAgent",
+          "title": "Vertex AI Service Agent",
           "stage": "GA"
         },
         {
@@ -278837,6 +279553,11 @@
         {
           "name": "roles/aiplatform.sessionUser",
           "title": "Agent Platform Sessions User Role",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -279733,16 +280454,6 @@
       "action": "cancel",
       "granted_by_roles": [
         {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.admin",
-          "title": "Agent Platform Administrator",
-          "stage": "GA"
-        },
-        {
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
           "stage": "BETA"
@@ -279753,38 +280464,8 @@
           "stage": "BETA"
         },
         {
-          "name": "roles/aiplatform.customCodeServiceAgent",
-          "title": "Vertex AI Custom Code Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.serviceAgent",
-          "title": "Vertex AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.user",
-          "title": "Agent Platform User",
-          "stage": "GA"
-        },
-        {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/visualinspection.serviceAgent",
-          "title": "Visual Inspection AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -279796,53 +280477,13 @@
       "action": "create",
       "granted_by_roles": [
         {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.admin",
-          "title": "Agent Platform Administrator",
-          "stage": "GA"
-        },
-        {
           "name": "roles/aiplatform.agentsUser",
           "title": "Agent Platform Agents User Role",
           "stage": "BETA"
         },
         {
-          "name": "roles/aiplatform.customCodeServiceAgent",
-          "title": "Vertex AI Custom Code Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.serviceAgent",
-          "title": "Vertex AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.user",
-          "title": "Agent Platform User",
-          "stage": "GA"
-        },
-        {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/visualinspection.serviceAgent",
-          "title": "Visual Inspection AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -279854,16 +280495,6 @@
       "action": "delete",
       "granted_by_roles": [
         {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.admin",
-          "title": "Agent Platform Administrator",
-          "stage": "GA"
-        },
-        {
           "name": "roles/aiplatform.agentsAdmin",
           "title": "Agent Platform Agents Admin Role",
           "stage": "BETA"
@@ -279874,38 +280505,8 @@
           "stage": "BETA"
         },
         {
-          "name": "roles/aiplatform.customCodeServiceAgent",
-          "title": "Vertex AI Custom Code Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.serviceAgent",
-          "title": "Vertex AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.user",
-          "title": "Agent Platform User",
-          "stage": "GA"
-        },
-        {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/visualinspection.serviceAgent",
-          "title": "Visual Inspection AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -279917,63 +280518,13 @@
       "action": "get",
       "granted_by_roles": [
         {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.admin",
-          "title": "Agent Platform Administrator",
-          "stage": "GA"
-        },
-        {
           "name": "roles/aiplatform.agentsUser",
           "title": "Agent Platform Agents User Role",
           "stage": "BETA"
         },
         {
-          "name": "roles/aiplatform.customCodeServiceAgent",
-          "title": "Vertex AI Custom Code Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.serviceAgent",
-          "title": "Vertex AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.user",
-          "title": "Agent Platform User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.viewer",
-          "title": "Agent Platform Viewer",
-          "stage": "GA"
-        },
-        {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/visualinspection.serviceAgent",
-          "title": "Visual Inspection AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -279985,44 +280536,9 @@
       "action": "list",
       "granted_by_roles": [
         {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.admin",
-          "title": "Agent Platform Administrator",
-          "stage": "GA"
-        },
-        {
           "name": "roles/aiplatform.agentsUser",
           "title": "Agent Platform Agents User Role",
           "stage": "BETA"
-        },
-        {
-          "name": "roles/aiplatform.customCodeServiceAgent",
-          "title": "Vertex AI Custom Code Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.serviceAgent",
-          "title": "Vertex AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.user",
-          "title": "Agent Platform User",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.viewer",
-          "title": "Agent Platform Viewer",
-          "stage": "GA"
         },
         {
           "name": "roles/chronicle.serviceAgent",
@@ -280043,21 +280559,6 @@
           "name": "roles/iam.securityReviewer",
           "title": "Security Reviewer",
           "stage": "GA"
-        },
-        {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/visualinspection.serviceAgent",
-          "title": "Visual Inspection AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
         }
       ]
     },
@@ -280068,53 +280569,13 @@
       "action": "update",
       "granted_by_roles": [
         {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.admin",
-          "title": "Agent Platform Administrator",
-          "stage": "GA"
-        },
-        {
           "name": "roles/aiplatform.agentsUser",
           "title": "Agent Platform Agents User Role",
           "stage": "BETA"
         },
         {
-          "name": "roles/aiplatform.customCodeServiceAgent",
-          "title": "Vertex AI Custom Code Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.editor",
-          "title": "Aiplatform Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.serviceAgent",
-          "title": "Vertex AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/aiplatform.user",
-          "title": "Agent Platform User",
-          "stage": "GA"
-        },
-        {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/visualinspection.serviceAgent",
-          "title": "Visual Inspection AI Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -323340,82 +323801,6 @@
       ]
     },
     {
-      "name": "appengine.memcache.getKey",
-      "service": "appengine",
-      "resource": "memcache",
-      "action": "getKey",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/appengine.admin",
-          "title": "App Engine Service Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/appengine.editor",
-          "title": "App Engine Service Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/appengine.viewer",
-          "title": "App Engine Service Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "appengine.memcache.list",
-      "service": "appengine",
-      "resource": "memcache",
-      "action": "list",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/appengine.admin",
-          "title": "App Engine Service Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/appengine.editor",
-          "title": "App Engine Service Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/appengine.viewer",
-          "title": "App Engine Service Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
       "name": "appengine.memcache.update",
       "service": "appengine",
       "resource": "memcache",
@@ -324347,29 +324732,6 @@
         {
           "name": "roles/writer",
           "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "appengine.versions.getFileContents",
-      "service": "appengine",
-      "resource": "versions",
-      "action": "getFileContents",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/appengine.admin",
-          "title": "App Engine Service Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/appengine.codeViewer",
-          "title": "App Engine Code Viewer",
           "stage": "GA"
         }
       ]
@@ -488346,298 +488708,6 @@
       ]
     },
     {
-      "name": "cloudasset.assets.exportGameservicesGameServerClusters",
-      "service": "cloudasset",
-      "resource": "assets",
-      "action": "exportGameservicesGameServerClusters",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/apphub.appManagementViewer",
-          "title": "App Management Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/auditmanager.serviceAgent",
-          "title": "Audit Manager Auditing Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.admin",
-          "title": "Cloud Asset Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.editor",
-          "title": "Cloud Asset Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.owner",
-          "title": "Cloud Asset Owner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.viewer",
-          "title": "Cloud Asset Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudhub.operator",
-          "title": "Cloud Hub Operator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/cloudsecuritycompliance.serviceAgent",
-          "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/riskmanager.serviceAgent",
-          "title": "Risk Manager Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.controlServiceAgent",
-          "title": "Security Center Control Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.securityHealthAnalyticsServiceAgent",
-          "title": "Security Health Analytics Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.serviceAgent",
-          "title": "Security Center Service Agent",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "cloudasset.assets.exportGameservicesGameServerConfigs",
-      "service": "cloudasset",
-      "resource": "assets",
-      "action": "exportGameservicesGameServerConfigs",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/apphub.appManagementViewer",
-          "title": "App Management Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/auditmanager.serviceAgent",
-          "title": "Audit Manager Auditing Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.admin",
-          "title": "Cloud Asset Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.editor",
-          "title": "Cloud Asset Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.owner",
-          "title": "Cloud Asset Owner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.viewer",
-          "title": "Cloud Asset Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudhub.operator",
-          "title": "Cloud Hub Operator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/cloudsecuritycompliance.serviceAgent",
-          "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/riskmanager.serviceAgent",
-          "title": "Risk Manager Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.controlServiceAgent",
-          "title": "Security Center Control Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.securityHealthAnalyticsServiceAgent",
-          "title": "Security Health Analytics Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.serviceAgent",
-          "title": "Security Center Service Agent",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "cloudasset.assets.exportGameservicesGameServerDeployments",
-      "service": "cloudasset",
-      "resource": "assets",
-      "action": "exportGameservicesGameServerDeployments",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/apphub.appManagementViewer",
-          "title": "App Management Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/auditmanager.serviceAgent",
-          "title": "Audit Manager Auditing Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.admin",
-          "title": "Cloud Asset Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.editor",
-          "title": "Cloud Asset Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.owner",
-          "title": "Cloud Asset Owner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.viewer",
-          "title": "Cloud Asset Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudhub.operator",
-          "title": "Cloud Hub Operator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/cloudsecuritycompliance.serviceAgent",
-          "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/riskmanager.serviceAgent",
-          "title": "Risk Manager Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.controlServiceAgent",
-          "title": "Security Center Control Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.securityHealthAnalyticsServiceAgent",
-          "title": "Security Health Analytics Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.serviceAgent",
-          "title": "Security Center Service Agent",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "cloudasset.assets.exportGameservicesRealms",
-      "service": "cloudasset",
-      "resource": "assets",
-      "action": "exportGameservicesRealms",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/apphub.appManagementViewer",
-          "title": "App Management Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/auditmanager.serviceAgent",
-          "title": "Audit Manager Auditing Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.admin",
-          "title": "Cloud Asset Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.editor",
-          "title": "Cloud Asset Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.owner",
-          "title": "Cloud Asset Owner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.viewer",
-          "title": "Cloud Asset Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudhub.operator",
-          "title": "Cloud Hub Operator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/cloudsecuritycompliance.serviceAgent",
-          "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/riskmanager.serviceAgent",
-          "title": "Risk Manager Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.controlServiceAgent",
-          "title": "Security Center Control Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.securityHealthAnalyticsServiceAgent",
-          "title": "Security Health Analytics Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.serviceAgent",
-          "title": "Security Center Service Agent",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
       "name": "cloudasset.assets.exportGkeBackupBackupPlans",
       "service": "cloudasset",
       "resource": "assets",
@@ -525323,298 +525393,6 @@
       ]
     },
     {
-      "name": "cloudasset.assets.listGameservicesGameServerClusters",
-      "service": "cloudasset",
-      "resource": "assets",
-      "action": "listGameservicesGameServerClusters",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/apphub.appManagementViewer",
-          "title": "App Management Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/auditmanager.serviceAgent",
-          "title": "Audit Manager Auditing Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.admin",
-          "title": "Cloud Asset Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.editor",
-          "title": "Cloud Asset Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.owner",
-          "title": "Cloud Asset Owner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.viewer",
-          "title": "Cloud Asset Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudhub.operator",
-          "title": "Cloud Hub Operator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/cloudsecuritycompliance.serviceAgent",
-          "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/riskmanager.serviceAgent",
-          "title": "Risk Manager Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.controlServiceAgent",
-          "title": "Security Center Control Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.securityHealthAnalyticsServiceAgent",
-          "title": "Security Health Analytics Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.serviceAgent",
-          "title": "Security Center Service Agent",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "cloudasset.assets.listGameservicesGameServerConfigs",
-      "service": "cloudasset",
-      "resource": "assets",
-      "action": "listGameservicesGameServerConfigs",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/apphub.appManagementViewer",
-          "title": "App Management Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/auditmanager.serviceAgent",
-          "title": "Audit Manager Auditing Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.admin",
-          "title": "Cloud Asset Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.editor",
-          "title": "Cloud Asset Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.owner",
-          "title": "Cloud Asset Owner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.viewer",
-          "title": "Cloud Asset Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudhub.operator",
-          "title": "Cloud Hub Operator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/cloudsecuritycompliance.serviceAgent",
-          "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/riskmanager.serviceAgent",
-          "title": "Risk Manager Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.controlServiceAgent",
-          "title": "Security Center Control Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.securityHealthAnalyticsServiceAgent",
-          "title": "Security Health Analytics Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.serviceAgent",
-          "title": "Security Center Service Agent",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "cloudasset.assets.listGameservicesGameServerDeployments",
-      "service": "cloudasset",
-      "resource": "assets",
-      "action": "listGameservicesGameServerDeployments",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/apphub.appManagementViewer",
-          "title": "App Management Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/auditmanager.serviceAgent",
-          "title": "Audit Manager Auditing Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.admin",
-          "title": "Cloud Asset Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.editor",
-          "title": "Cloud Asset Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.owner",
-          "title": "Cloud Asset Owner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.viewer",
-          "title": "Cloud Asset Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudhub.operator",
-          "title": "Cloud Hub Operator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/cloudsecuritycompliance.serviceAgent",
-          "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/riskmanager.serviceAgent",
-          "title": "Risk Manager Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.controlServiceAgent",
-          "title": "Security Center Control Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.securityHealthAnalyticsServiceAgent",
-          "title": "Security Health Analytics Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.serviceAgent",
-          "title": "Security Center Service Agent",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "cloudasset.assets.listGameservicesRealms",
-      "service": "cloudasset",
-      "resource": "assets",
-      "action": "listGameservicesRealms",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/apphub.appManagementViewer",
-          "title": "App Management Viewer",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/auditmanager.serviceAgent",
-          "title": "Audit Manager Auditing Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.admin",
-          "title": "Cloud Asset Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.editor",
-          "title": "Cloud Asset Editor",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.owner",
-          "title": "Cloud Asset Owner",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudasset.viewer",
-          "title": "Cloud Asset Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/cloudhub.operator",
-          "title": "Cloud Hub Operator",
-          "stage": "BETA"
-        },
-        {
-          "name": "roles/cloudsecuritycompliance.serviceAgent",
-          "title": "Cloud Security Compliance Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/riskmanager.serviceAgent",
-          "title": "Risk Manager Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.controlServiceAgent",
-          "title": "Security Center Control Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.securityHealthAnalyticsServiceAgent",
-          "title": "Security Health Analytics Service Agent",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/securitycenter.serviceAgent",
-          "title": "Security Center Service Agent",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
       "name": "cloudasset.assets.listGkeBackupBackupPlans",
       "service": "cloudasset",
       "resource": "assets",
@@ -554933,6 +554711,41 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.colabEnterpriseAdmin",
+          "title": "Colab Enterprise Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreAdmin",
+          "title": "Agent Platform Feature Store Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreInstanceCreator",
+          "title": "Agent Platform Feature Store Instance Creator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreUser",
+          "title": "Agent Platform Feature Store User",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.notebookRuntimeAdmin",
+          "title": "Notebook Runtime Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/alloydb.admin",
           "title": "AlloyDB Admin",
           "stage": "GA"
@@ -555308,6 +555121,41 @@
         {
           "name": "roles/admin",
           "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.colabEnterpriseAdmin",
+          "title": "Colab Enterprise Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreAdmin",
+          "title": "Agent Platform Feature Store Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreInstanceCreator",
+          "title": "Agent Platform Feature Store Instance Creator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreUser",
+          "title": "Agent Platform Feature Store User",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.notebookRuntimeAdmin",
+          "title": "Notebook Runtime Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -555711,6 +555559,41 @@
         {
           "name": "roles/admin",
           "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.colabEnterpriseAdmin",
+          "title": "Colab Enterprise Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreAdmin",
+          "title": "Agent Platform Feature Store Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreInstanceCreator",
+          "title": "Agent Platform Feature Store Instance Creator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreUser",
+          "title": "Agent Platform Feature Store User",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.notebookRuntimeAdmin",
+          "title": "Notebook Runtime Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -557259,6 +557142,41 @@
           "stage": "GA"
         },
         {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.colabEnterpriseAdmin",
+          "title": "Colab Enterprise Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreAdmin",
+          "title": "Agent Platform Feature Store Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreInstanceCreator",
+          "title": "Agent Platform Feature Store Instance Creator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreUser",
+          "title": "Agent Platform Feature Store User",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.notebookRuntimeAdmin",
+          "title": "Notebook Runtime Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/alloydb.admin",
           "title": "AlloyDB Admin",
           "stage": "GA"
@@ -557674,6 +557592,41 @@
         {
           "name": "roles/admin",
           "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.admin",
+          "title": "Agent Platform Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.colabEnterpriseAdmin",
+          "title": "Colab Enterprise Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreAdmin",
+          "title": "Agent Platform Feature Store Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreInstanceCreator",
+          "title": "Agent Platform Feature Store Instance Creator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.featurestoreUser",
+          "title": "Agent Platform Feature Store User",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/aiplatform.notebookRuntimeAdmin",
+          "title": "Notebook Runtime Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/aiplatform.user",
+          "title": "Agent Platform User",
           "stage": "GA"
         },
         {
@@ -667884,6 +667837,16 @@
           "stage": "GA"
         },
         {
+          "name": "roles/bigquery.studioAdmin",
+          "title": "BigQuery Studio Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/bigquery.studioUser",
+          "title": "BigQuery Studio User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/cloudbuild.integrationsOwner",
           "title": "Cloud Build Integrations Owner",
           "stage": "GA"
@@ -668006,6 +667969,11 @@
         {
           "name": "roles/dataproc.editor",
           "title": "Dataproc Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.serverlessEditor",
+          "title": "Dataproc Serverless Editor",
           "stage": "GA"
         },
         {
@@ -668728,6 +668696,16 @@
           "stage": "GA"
         },
         {
+          "name": "roles/bigquery.studioAdmin",
+          "title": "BigQuery Studio Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/bigquery.studioUser",
+          "title": "BigQuery Studio User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/cloudmigration.inframanager",
           "title": "Velostrata Manager",
           "stage": "BETA"
@@ -668835,6 +668813,11 @@
         {
           "name": "roles/dataproc.editor",
           "title": "Dataproc Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.serverlessEditor",
+          "title": "Dataproc Serverless Editor",
           "stage": "GA"
         },
         {
@@ -724227,6 +724210,16 @@
           "stage": "GA"
         },
         {
+          "name": "roles/bigquery.studioAdmin",
+          "title": "BigQuery Studio Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/bigquery.studioUser",
+          "title": "BigQuery Studio User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/cloudbuild.integrationsOwner",
           "title": "Cloud Build Integrations Owner",
           "stage": "GA"
@@ -724334,6 +724327,21 @@
         {
           "name": "roles/dataprep.serviceAgent",
           "title": "Dataprep Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.admin",
+          "title": "Dataproc Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.editor",
+          "title": "Dataproc Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.serverlessEditor",
+          "title": "Dataproc Serverless Editor",
           "stage": "GA"
         },
         {
@@ -724803,6 +724811,16 @@
           "stage": "GA"
         },
         {
+          "name": "roles/bigquery.studioAdmin",
+          "title": "BigQuery Studio Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/bigquery.studioUser",
+          "title": "BigQuery Studio User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/cloudbuild.integrationsOwner",
           "title": "Cloud Build Integrations Owner",
           "stage": "GA"
@@ -724910,6 +724928,21 @@
         {
           "name": "roles/dataprep.serviceAgent",
           "title": "Dataprep Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.admin",
+          "title": "Dataproc Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.editor",
+          "title": "Dataproc Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.serverlessEditor",
+          "title": "Dataproc Serverless Editor",
           "stage": "GA"
         },
         {
@@ -749334,6 +749367,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/saasservicemgmt.serviceAgent",
+          "title": "SaaS Service Management Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/workloadmanager.serviceAgent",
           "title": "Workload Manager Service Agent",
           "stage": "GA"
@@ -749630,6 +749668,11 @@
         {
           "name": "roles/reader",
           "title": "Reader",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/saasservicemgmt.serviceAgent",
+          "title": "SaaS Service Management Service Agent",
           "stage": "GA"
         },
         {
@@ -902436,6 +902479,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/cloudaicompanion.serviceAgent",
           "title": "Gemini for Google Cloud Service Agent",
           "stage": "GA"
@@ -902589,6 +902637,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/cloudbuild.serviceAgent",
           "title": "Cloud Build Service Agent",
           "stage": "GA"
@@ -902624,6 +902677,11 @@
         {
           "name": "roles/admin",
           "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
           "stage": "GA"
         },
         {
@@ -903293,6 +903351,46 @@
       "action": "use",
       "granted_by_roles": [
         {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/bigquery.studioUser",
+          "title": "BigQuery Studio User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/designcenter.admin",
+          "title": "Application Design Center Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/designcenter.applicationAdmin",
+          "title": "Application Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/developerconnect.admin",
+          "title": "Developer Connect Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/developerconnect.serviceAgent",
+          "title": "Developer Connect Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/developerconnect.user",
+          "title": "Developer Connect User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
           "stage": "GA"
@@ -903315,6 +903413,11 @@
         {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -904106,6 +904209,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/cloudaicompanion.serviceAgent",
           "title": "Gemini for Google Cloud Service Agent",
           "stage": "GA"
@@ -904294,6 +904402,11 @@
         {
           "name": "roles/bigquery.studioUser",
           "title": "BigQuery Studio User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
           "stage": "GA"
         },
         {
@@ -904576,6 +904689,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/cloudaicompanion.serviceAgent",
           "title": "Gemini for Google Cloud Service Agent",
           "stage": "GA"
@@ -904754,6 +904872,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/cloudaicompanion.serviceAgent",
           "title": "Gemini for Google Cloud Service Agent",
           "stage": "GA"
@@ -904872,6 +904995,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/dataflow.serviceAgent",
           "title": "Cloud Dataflow Service Agent",
           "stage": "GA"
@@ -904977,6 +905105,11 @@
         {
           "name": "roles/cloudaicompanion.serviceAgent",
           "title": "Gemini for Google Cloud Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/cloudbuild.serviceAgent",
+          "title": "Cloud Build Service Agent",
           "stage": "GA"
         },
         {
@@ -905181,6 +905314,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/designcenter.admin",
           "title": "Application Design Center Admin",
           "stage": "GA"
@@ -905234,6 +905372,51 @@
       "action": "use",
       "granted_by_roles": [
         {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/bigquery.studioUser",
+          "title": "BigQuery Studio User",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/cloudbuild.serviceAgent",
+          "title": "Cloud Build Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/designcenter.admin",
+          "title": "Application Design Center Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/designcenter.applicationAdmin",
+          "title": "Application Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/developerconnect.admin",
+          "title": "Developer Connect Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/developerconnect.serviceAgent",
+          "title": "Developer Connect Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/developerconnect.user",
+          "title": "Developer Connect User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
           "stage": "GA"
@@ -905251,6 +905434,11 @@
         {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -906074,6 +906262,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/ces.serviceAgent",
+          "title": "Customer Engagement Suite Service Agent",
+          "stage": "GA"
+        },
+        {
           "name": "roles/cloudaicompanion.codeToolsAdmin",
           "title": "Gemini Code Assist Tools Admin",
           "stage": "BETA"
@@ -906082,6 +906275,11 @@
           "name": "roles/cloudaicompanion.codeToolsUser",
           "title": "Gemini Code Assist Tools User",
           "stage": "BETA"
+        },
+        {
+          "name": "roles/cloudbuild.serviceAgent",
+          "title": "Cloud Build Service Agent",
+          "stage": "GA"
         },
         {
           "name": "roles/cloudhub.operator",
@@ -927798,6 +927996,11 @@
         {
           "name": "roles/admin",
           "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/databaseinsights.serviceAgent",
+          "title": "Database Insights Service Agent",
           "stage": "GA"
         },
         {
@@ -1012231,6 +1012434,21 @@
       "action": "queryData",
       "granted_by_roles": [
         {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/bigquery.studioAdmin",
+          "title": "BigQuery Studio Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/bigquery.studioUser",
+          "title": "BigQuery Studio User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
           "stage": "GA"
@@ -1012294,6 +1012512,16 @@
           "name": "roles/reader",
           "title": "Reader",
           "stage": "GA"
+        },
+        {
+          "name": "roles/viewer",
+          "title": "Viewer (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
+          "stage": "GA"
         }
       ]
     },
@@ -1012303,6 +1012531,21 @@
       "resource": "locations",
       "action": "suggestContext",
       "granted_by_roles": [
+        {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/bigquery.studioAdmin",
+          "title": "BigQuery Studio Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/bigquery.studioUser",
+          "title": "BigQuery Studio User",
+          "stage": "GA"
+        },
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
@@ -1012361,6 +1012604,16 @@
         {
           "name": "roles/reader",
           "title": "Reader",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/viewer",
+          "title": "Viewer (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -1055830,11 +1056083,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
           "name": "roles/writer",
           "title": "Writer",
           "stage": "GA"
@@ -1055875,11 +1056123,6 @@
         {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
           "stage": "GA"
         },
         {
@@ -1055966,11 +1056209,6 @@
         {
           "name": "roles/owner",
           "title": "Owner (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
           "stage": "GA"
         },
         {
@@ -1158985,260 +1159223,6 @@
         {
           "name": "roles/viewer",
           "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.create",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "create",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.delete",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "delete",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.diagnose",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "diagnose",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.get",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "get",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.getIamPolicy",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "getIamPolicy",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/wiz.cloudInventoryViewer",
-          "title": "Wiz Cloud Inventory Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.list",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "list",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/viewer",
-          "title": "Viewer (Legacy)",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/wiz.cloudInventoryViewer",
-          "title": "Wiz Cloud Inventory Viewer",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.reset",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "reset",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.setIamPolicy",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "setIamPolicy",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.start",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "start",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.stop",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "stop",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.switch",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "switch",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.update",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "update",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
-          "stage": "GA"
-        },
-        {
-          "name": "roles/writer",
-          "title": "Writer",
-          "stage": "GA"
-        }
-      ]
-    },
-    {
-      "name": "notebooks.runtimes.upgrade",
-      "service": "notebooks",
-      "resource": "runtimes",
-      "action": "upgrade",
-      "granted_by_roles": [
-        {
-          "name": "roles/admin",
-          "title": "Admin",
           "stage": "GA"
         },
         {
@@ -1306134,6 +1306118,21 @@
       "action": "get",
       "granted_by_roles": [
         {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/apphub.appManagementViewer",
+          "title": "App Management Viewer",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/cloudhub.operator",
+          "title": "Cloud Hub Operator",
+          "stage": "BETA"
+        },
+        {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
           "stage": "GA"
@@ -1306152,6 +1306151,26 @@
           "name": "roles/reader",
           "title": "Reader",
           "stage": "GA"
+        },
+        {
+          "name": "roles/servicehealth.admin",
+          "title": "Servicehealth Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/servicehealth.viewer",
+          "title": "Personalized Service Health Viewer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/viewer",
+          "title": "Viewer (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
+          "stage": "GA"
         }
       ]
     },
@@ -1306161,6 +1306180,21 @@
       "resource": "impacts",
       "action": "list",
       "granted_by_roles": [
+        {
+          "name": "roles/admin",
+          "title": "Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/apphub.appManagementViewer",
+          "title": "App Management Viewer",
+          "stage": "BETA"
+        },
+        {
+          "name": "roles/cloudhub.operator",
+          "title": "Cloud Hub Operator",
+          "stage": "BETA"
+        },
         {
           "name": "roles/editor",
           "title": "Editor (Legacy)",
@@ -1306194,6 +1306228,26 @@
         {
           "name": "roles/reader",
           "title": "Reader",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/servicehealth.admin",
+          "title": "Servicehealth Admin",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/servicehealth.viewer",
+          "title": "Personalized Service Health Viewer",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/viewer",
+          "title": "Viewer (Legacy)",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/writer",
+          "title": "Writer",
           "stage": "GA"
         }
       ]
@@ -1318674,6 +1318728,21 @@
           "stage": "GA"
         },
         {
+          "name": "roles/dataproc.admin",
+          "title": "Dataproc Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.editor",
+          "title": "Dataproc Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.serverlessEditor",
+          "title": "Dataproc Serverless Editor",
+          "stage": "GA"
+        },
+        {
           "name": "roles/dataproc.serviceAgent",
           "title": "Dataproc Service Agent",
           "stage": "GA"
@@ -1319282,6 +1319351,11 @@
           "stage": "GA"
         },
         {
+          "name": "roles/bigquery.studioUser",
+          "title": "BigQuery Studio User",
+          "stage": "GA"
+        },
+        {
           "name": "roles/chronicle.serviceAgent",
           "title": "Chronicle Service Agent",
           "stage": "GA"
@@ -1319604,6 +1319678,21 @@
         {
           "name": "roles/dataprep.serviceAgent",
           "title": "Dataprep Service Agent",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.admin",
+          "title": "Dataproc Administrator",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.editor",
+          "title": "Dataproc Editor",
+          "stage": "GA"
+        },
+        {
+          "name": "roles/dataproc.serverlessEditor",
+          "title": "Dataproc Serverless Editor",
           "stage": "GA"
         },
         {
@@ -1344640,11 +1344729,6 @@
           "stage": "GA"
         },
         {
-          "name": "roles/wiz.cloudInventoryViewer",
-          "title": "Wiz Cloud Inventory Viewer",
-          "stage": "GA"
-        },
-        {
           "name": "roles/wiz.dataSecurityScanner",
           "title": "Wiz Data Security Manager",
           "stage": "GA"
@@ -1357991,32 +1358075,32 @@
         {
           "name": "roles/universalledger.admin",
           "title": "Universal Ledger Admin",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.editor",
           "title": "Universal Ledger Editor",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.endpointViewer",
           "title": "Universal Ledger Endpoint Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkUser",
           "title": "Universal Ledger Network User",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkViewer",
           "title": "Universal Ledger Network Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.viewer",
           "title": "Universal Ledger Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/viewer",
@@ -1358079,32 +1358163,32 @@
         {
           "name": "roles/universalledger.admin",
           "title": "Universal Ledger Admin",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.editor",
           "title": "Universal Ledger Editor",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.endpointViewer",
           "title": "Universal Ledger Endpoint Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkUser",
           "title": "Universal Ledger Network User",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkViewer",
           "title": "Universal Ledger Network Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.viewer",
           "title": "Universal Ledger Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/viewer",
@@ -1358152,27 +1358236,27 @@
         {
           "name": "roles/universalledger.admin",
           "title": "Universal Ledger Admin",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.editor",
           "title": "Universal Ledger Editor",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkUser",
           "title": "Universal Ledger Network User",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkViewer",
           "title": "Universal Ledger Network Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.viewer",
           "title": "Universal Ledger Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/viewer",
@@ -1358210,17 +1358294,17 @@
         {
           "name": "roles/universalledger.admin",
           "title": "Universal Ledger Admin",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.editor",
           "title": "Universal Ledger Editor",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkUser",
           "title": "Universal Ledger Network User",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/writer",
@@ -1358263,32 +1358347,32 @@
         {
           "name": "roles/universalledger.admin",
           "title": "Universal Ledger Admin",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.editor",
           "title": "Universal Ledger Editor",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.endpointViewer",
           "title": "Universal Ledger Endpoint Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkUser",
           "title": "Universal Ledger Network User",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkViewer",
           "title": "Universal Ledger Network Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.viewer",
           "title": "Universal Ledger Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/viewer",
@@ -1358351,32 +1358435,32 @@
         {
           "name": "roles/universalledger.admin",
           "title": "Universal Ledger Admin",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.editor",
           "title": "Universal Ledger Editor",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.endpointViewer",
           "title": "Universal Ledger Endpoint Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkUser",
           "title": "Universal Ledger Network User",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.networkViewer",
           "title": "Universal Ledger Network Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/universalledger.viewer",
           "title": "Universal Ledger Viewer",
-          "stage": "BETA"
+          "stage": "GA"
         },
         {
           "name": "roles/viewer",
@@ -1391535,8 +1391619,8 @@
   ],
   "metadata": {
     "total_roles": 2447,
-    "total_permissions": 14529,
-    "last_updated": "2026-12-12T16:28:18.924386Z",
+    "total_permissions": 14505,
+    "last_updated": "2026-12-13T15:29:45.509406Z",
     "source": "Google Cloud IAM API"
   }
 }
